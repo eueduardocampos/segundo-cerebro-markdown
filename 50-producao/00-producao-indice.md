@@ -14,4 +14,5 @@ O que você produz e entrega (textos, aulas, relatórios, peças) e o **passo a 
 
 | Tipo | Método |
 |---|---|
-| (nenhum ainda) | |
+| [[50-producao/10-entrega-ao-cliente/00-entrega-ao-cliente-indice|Entrega ao cliente]] | [[50-producao/10-entrega-ao-cliente/10-metodo]] |
+| [[50-producao/20-comercial/00-comercial-indice|Comercial]] | [[50-producao/20-comercial/10-metodo]] |
