@@ -1,20 +1,20 @@
 ---
+titulo: Modelos: índice
 tipo: indice
-projeto: [nome do seu projeto]
-atualizado: 2026-12-20
+versao: 1.0
+atualizado: 2026-12-21
+status: indice
 ---
 
 # Modelos
 
 ← [[00-governanca/00-governanca-indice]]
 
-Cada peça nova começa copiando o modelo dela para a pasta da peça.
+Copie o modelo, troque o conteúdo e nunca edite o próprio modelo para uma peça específica.
 
-| Peça | Modelo | Vai para |
-|---|---|---|
-| Vídeo do YouTube | [[00-governanca/modelos/modelo-video]] | `03-youtube/02-videos/AAAA-MM-DD-titulo/` |
-| Edição da newsletter | [[00-governanca/modelos/modelo-newsletter]] | `04-newsletter/01-edicoes/AAAA-MM-DD-titulo/` |
-| Post, carrossel ou curto | [[00-governanca/modelos/modelo-post]] | `05-redes-sociais/<formato>/AAAA-MM-DD-titulo/` |
-| Estudo | [[00-governanca/modelos/modelo-estudo]] | `10-estudos/AAAA-MM-DD-titulo/` |
-
-Atualizado em 2026-12-20.
+| Modelo | Quando usar |
+|---|---|
+| [[00-governanca/modelos/10-modelo-nota]] | Qualquer nota solta |
+| [[00-governanca/modelos/20-modelo-projeto]] | Abrir um projeto ou peça |
+| [[00-governanca/modelos/30-modelo-estudo]] | Registrar uma pesquisa |
+| [[00-governanca/modelos/40-modelo-skill]] | Escrever uma skill nova |

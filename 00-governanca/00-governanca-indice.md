@@ -1,24 +1,17 @@
 ---
+titulo: Governança: índice
 tipo: indice
-projeto: [nome do seu projeto]
-atualizado: 2026-12-20
+versao: 1.0
+atualizado: 2026-12-21
+status: indice
 ---
 
 # Governança
 
-← [[00-meu-cerebro-indice]]
+As regras da própria pasta. A IA lê isto quando precisa entender **por que** a pasta é organizada assim. Os passos práticos estão em [[10-skills/00-skills-indice|10-skills]].
 
-As regras de organização desta pasta. Um arquivo por assunto: leia só o que precisar.
-
-| Assunto | Arquivo |
+| Arquivo | O que explica |
 |---|---|
-| Como nomear pastas e arquivos | [[00-governanca/nomenclatura]] |
-| Como numerar pastas | [[00-governanca/hierarquia-numerada]] |
-| O que pode ficar na raiz e o que cada bloco guarda | [[00-governanca/estrutura-da-raiz]] |
-| Modelos de vídeo, newsletter, post e estudo | [[00-governanca/modelos/00-modelos-indice\|modelos]] |
-
-## Quando atualizar
-
-Sempre que uma decisão de organização for tomada (convenção nova, exceção, mudança de critério), ela entra aqui primeiro e só depois é aplicada nas pastas.
-
-Atualizado em 2026-12-20.
+| [[00-governanca/10-principios]] | Os princípios do cérebro |
+| [[00-governanca/20-estrutura-da-raiz]] | O que pode ficar na raiz |
+| [[00-governanca/modelos/00-modelos-indice|modelos]] | Modelos de arquivo para copiar |
