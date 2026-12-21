@@ -14,4 +14,6 @@ O que você produz e entrega (textos, aulas, relatórios, peças) e o **passo a 
 
 | Tipo | Método |
 |---|---|
-| (nenhum ainda) | |
+| [[50-producao/10-documentacao-do-produto/00-documentacao-do-produto-indice|Documentação do produto]] | [[50-producao/10-documentacao-do-produto/10-metodo]] |
+| [[50-producao/20-releases-e-changelog/00-releases-e-changelog-indice|Releases e changelog]] | [[50-producao/20-releases-e-changelog/10-metodo]] |
+| [[50-producao/30-suporte-e-base-de-ajuda/00-suporte-e-base-de-ajuda-indice|Suporte e base de ajuda]] | [[50-producao/30-suporte-e-base-de-ajuda/10-metodo]] |
