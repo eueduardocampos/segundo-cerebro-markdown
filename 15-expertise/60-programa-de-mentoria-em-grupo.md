@@ -23,7 +23,7 @@ Você vai montar ou reorganizar um acompanhamento em grupo e quer que ele funcio
 5. **Peça câmera aberta e estimule a conexão entre pares.** Colegas mais avançados podem ensinar. O mentor não precisa ser o dono da resposta em toda conversa.
 6. **Abra uma rodada livre de perguntas, que só termina quando a última pessoa sair.** Responda a mesma pergunta quantas vezes for preciso.
 7. **Faça sessões de casos ao vivo.** Qualquer pessoa pode trazer o seu. Não prometa tempo igual para todos. Cada caso vira aprendizado para o grupo.
-8. **Acompanhe entre os encontros.** Duas práticas: indicar o conteúdo certo ao aluno certo, no momento certo da jornada dele; e mandar devolutiva individual, em áudio ou texto, quando você vê algo no trabalho dele que merece correção ou reforço.
+8. **Acompanhe entre os encontros.** Duas práticas: indicar a cada aluno o material que combina com a fase em que ele está; e mandar devolutiva individual, em áudio ou texto, quando você vê algo no trabalho dele que merece correção ou reforço.
 9. **Dê a cada pessoa uma trilha individual**, definida a partir do onboarding e ajustada conforme o gargalo muda. Marque dois encontros individuais de profundidade: um no começo e outro perto do fim do ciclo.
 10. **Desenhe os módulos para não dependerem de ordem.** Cada módulo começa do zero e termina inteiro, para quem entra no meio não ficar devendo. Cada um entrega de duas a quatro ferramentas aplicáveis (modelo, diagnóstico, matriz, protocolo), não exercícios de fixação.
 11. **Abra canais de feedback:** pesquisa anônima recorrente e formulário mensal de sugestão de tema. Reorganize o conteúdo conforme o retorno.

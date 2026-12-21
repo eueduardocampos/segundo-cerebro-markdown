@@ -23,8 +23,8 @@ O especialista tem método e quer organizar o que vende, da porta de entrada ao 
 5. **Terceiro: acompanhamento em grupo contínuo** para quem quer ritmo, pares e trilha individual ([[15-expertise/60-programa-de-mentoria-em-grupo]]).
 6. **Quarto: acompanhamento individual** para quem tem contexto específico e volume que justifiquem atenção sob medida. O foco é implementar lado a lado até a operação funcionar sem você.
 7. **Quinto: entrega feita pela sua equipe**, para quem quer o resultado pronto. **Sexto: conselho estratégico de longo prazo**, para quem já tem a operação e quer decisão com olhar externo.
-8. **Escreva uma ficha para cada degrau:** para quem é; para quem não é; o que a pessoa leva; o que vem antes e depois e o que o degrau não substitui; as objeções mais comuns com resposta; o tom certo; chamadas para ação adequadas.
-9. **Deixe claro o critério de passagem.** Quem já tem clareza pode entrar direto num degrau maior. A sequência existe para orientar, não para travar.
+8. **Escreva uma ficha para cada degrau:** perfil ideal; perfil que não deve entrar; o que a pessoa leva; o que vem antes e depois e o que o degrau não substitui; as objeções mais comuns com resposta; o tom certo; chamadas para ação adequadas.
+9. **Deixe claro o critério de passagem.** Quem já está seguro do rumo pode entrar direto num degrau maior. A sequência existe para orientar, não para travar.
 10. **Defina o preço pela transformação, não pelo custo** (valores ficam fora deste cérebro, em [[60-recursos/10-registro-de-arquivos-externos]]). Se o resultado for realmente incerto, como num produto novo, diga isso ao cliente e cobre pelo custo de construção.
 
 ## Checklist final

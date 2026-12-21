@@ -16,7 +16,7 @@ Um possível cliente chegou confuso sobre o que priorizar e você vai conduzir a
 
 ## Passo a passo
 
-1. **Qualifique por exclusão antes de vender.** Esta sessão não serve para quem quer implementação, para quem já sabe o que fazer e precisa de alguém que execute junto, nem para quem busca apoio emocional.
+1. **Qualifique por exclusão antes de vender.** Esta sessão não serve para quem quer implementação, para quem tem o plano pronto e só procura alguém que execute ao lado, nem para quem busca apoio emocional.
 2. **Prepare a conversa com um assistente de roteiro.** Informe quem é a pessoa, o objetivo e o formato de reunião que você já usa. Peça abertura, desenvolvimento e fechamento.
 3. **Abra com acolhimento e contexto, sem pitch.**
 4. **Diagnostique ao vivo:** onde a pessoa está, onde quer chegar, o que já tentou. Ouça também a dor da equipe dela, não só a de quem decide.
@@ -26,7 +26,7 @@ Um possível cliente chegou confuso sobre o que priorizar e você vai conduzir a
 8. **Defina posicionamento, oferta mais estratégica do momento e o próximo passo.** Uma direção, não um cardápio.
 9. **Entregue um plano com lógica de prioridade** para as próximas semanas, e artefatos: mapa do negócio, lista objetiva do que mudar e gravação, se for online.
 10. **Diga o preço no momento certo e com narrativa.** Se a pessoa perguntar qual resultado esperar e você não souber, diga isso e proponha cobrar pelo custo de construção.
-11. **Aponte, sem pressão, qual degrau faz sentido depois** ([[15-expertise/40-oferta-e-esteira]]). Quem já tem clareza pode ir direto. O diagnóstico acelera, mas não é obrigatório.
+11. **Aponte, sem pressão, qual degrau faz sentido depois** ([[15-expertise/40-oferta-e-esteira]]). Quem já está seguro do rumo pode pular esta etapa. O diagnóstico acelera, mas não é obrigatório.
 12. **Registre o aprendizado** na ficha de atendimento, sem nome real, e no assistente para a próxima conversa.
 
 ## Checklist final

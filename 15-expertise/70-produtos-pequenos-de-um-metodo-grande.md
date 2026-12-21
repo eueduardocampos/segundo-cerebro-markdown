@@ -20,7 +20,7 @@ O especialista já tem um programa ou método extenso e quer criar portas de ent
 2. **Liste as ferramentas aplicáveis dentro dele** (modelo, diagnóstico, matriz, protocolo). Entre duas e quatro por módulo costuma ser o bastante.
 3. **Escolha o formato pela natureza da ferramenta.** Curso curto, quando o tema sustenta uma jornada breve. Modelo preenchível, quando há estrutura que se replica. Planilha, quando há cálculo, pontuação ou acompanhamento. Guia, quando o valor está na sequência e não no artefato.
 4. **Aplique a regra de corte:** o produto pequeno entrega a introdução e a ferramenta. Construção, profundidade e acompanhamento ficam no programa maior.
-5. **Faça cada produto apontar para o programa grande** como destino natural de quem quer a construção completa ([[15-expertise/40-oferta-e-esteira]]).
+5. **Faça cada produto apontar para o programa grande** como o caminho para quem deseja o trabalho completo ([[15-expertise/40-oferta-e-esteira]]).
 6. **Pense em portas temáticas:** um produto por módulo cria várias entradas, cada uma ligada a uma dor diferente.
 7. **Crie ao longo do ciclo, módulo a módulo**, e não como um catálogo pronto de uma vez.
 8. **Versione junto com o método.** Quando o método muda de edição, atualize ou retire os recortes antigos. A base da esteira deve vender sempre a versão viva.
