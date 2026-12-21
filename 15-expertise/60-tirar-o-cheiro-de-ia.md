@@ -18,7 +18,7 @@ Um texto gerado ou revisado por IA vai ser publicado em nome de uma pessoa, e vo
 
 1. **Rode a varredura de vocabulário inflado.** Procure palavras como jornada, ecossistema, cenário, estratégico, fundamental, essencial, crucial, robusto, holístico, além de aberturas como "neste artigo vamos explorar". Conte por mil palavras.
 2. **Conte os contrastes do tipo "não é isto, é aquilo" e os traços longos de pontuação.** Aceite no máximo um contraste por texto.
-3. **Procure restos de conversa** no começo ou no fim ("se quiser, no próximo passo eu posso..."). É o defeito mais grave, porque vai ao ar.
+3. **Procure restos de conversa** no começo ou no fim, como ofertas do assistente para continuar o trabalho. É o defeito mais grave, porque vai ao ar.
 4. **Procure afirmação sem fonte:** número solto, estudo sem origem, citação sem autor. Não invente. Mantenha o dado do original, liste em "para decisão humana" e troque nome de pessoa por função.
 5. **Abra com a situação que o leitor reconhece,** sem anunciar o que o texto vai fazer.
 6. **Feche sem pergunta genérica ao leitor e sem frase de efeito.** Termine com a ação concreta.

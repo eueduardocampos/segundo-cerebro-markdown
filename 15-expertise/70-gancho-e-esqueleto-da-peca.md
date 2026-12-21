@@ -18,9 +18,9 @@ Você vai escrever uma peça (post, roteiro, carrossel, legenda, fala) e quer um
 
 1. **Escreva a tese em uma frase e a antítese:** o clichê ou a solução rasa que o mercado repete.
 2. **Movimento 1, o gancho:** nomeie o problema com precisão, para o leitor se reconhecer. Tipos que funcionam: negar uma solução óbvia; um provérbio atualizado; uma confissão de bastidor com promessa de método; uma afirmação contraintuitiva; uma pergunta de reconhecimento; uma observação de cotidiano; um dado surpreendente seguido de caso pessoal; uma metáfora visual concreta.
-3. **Escreva três variações de gancho de tipos diferentes** e escolha com um teste: alguém se reconhece nesta frase? A primeira frase é a mais importante da peça.
+3. **Escreva três variações de gancho de tipos diferentes** e escolha com um teste: alguém se reconhece nesta frase? Gaste mais tempo na primeira frase do que em qualquer outra.
 4. **Movimento 2, o custo:** a consequência estrutural de não resolver, sem alarmismo.
-5. **Movimento 3, o reenquadre:** o problema não é o que parece. Pode usar contraste, mas no máximo um por peça, e varie a forma (pergunta, "só que", comparação).
+5. **Movimento 3, o reenquadre:** o problema está em outro lugar. Pode usar contraste, mas no máximo um por peça, e varie a forma (pergunta, "só que", comparação).
 6. **Movimento 4, o nome da solução:** o conceito ou a ferramenta, explicado em uma frase.
 7. **Movimento 5, a prova:** um caso real anonimizado, uma demonstração, um antes e depois ou uma relação clara de causa e efeito. Nunca depoimento vazio.
 8. **Movimento 6, a frase de tese:** curta, densa e que dê vontade de salvar. Teste: só você diria isso?

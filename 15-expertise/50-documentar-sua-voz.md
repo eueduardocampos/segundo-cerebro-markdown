@@ -23,7 +23,7 @@ Você vai criar ou atualizar o documento que ensina a IA (e outras pessoas) a es
 5. **Limpe o documento:** sem papel timbrado, logo, cabeçalho ou rodapé.
 6. **Faça um teste lado a lado.** Gere o mesmo texto (mesmo tema e tamanho) sem o documento e com ele. Peça ao assistente que liste as diferenças e leia com o seu ouvido: soa como você?
 7. **Meça.** Conte marcadores e tiques de fala por dez mil palavras em todo o acervo e compare com o que a análise qualitativa afirma. Um tique descrito como "muito frequente" pode se revelar raro quando medido. Corrija o documento com o número.
-8. **Escreva um dossiê de estilo por canal,** descrevendo o que foi realmente publicado: identidade no canal, evolução, pilares reais, estrutura por tipo de peça, tom, assinaturas e de três a seis modos de escrita, cada um com definição e exemplo datado. Ancore cada padrão em peças por data, com no máximo uma citação curta.
+8. **Escreva um dossiê de estilo por canal,** descrevendo o que foi realmente publicado: identidade no canal, evolução, pilares reais, estrutura por tipo de peça, tom, assinaturas e de três a seis modos de escrita, cada um com definição e exemplo datado. Ancore cada padrão em peças por data, e só uma citação curta por padrão, quando houver.
 9. **Mantenha uma tabela de conflitos entre o plano e a prática:** o que o plano manda, o que acontece de fato e a decisão do dono (manter como aspiração ou corrigir como erro). O dossiê descreve, quem decide é a pessoa.
 10. **Refaça a análise quando a voz mudar** e guarde cada versão com data.
 
