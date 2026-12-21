@@ -14,4 +14,5 @@ O que você produz e entrega (textos, aulas, relatórios, peças) e o **passo a 
 
 | Tipo | Método |
 |---|---|
-| (nenhum ainda) | |
+| [[50-producao/10-videos/00-videos-indice|Vídeos]] | [[50-producao/10-videos/10-metodo]] |
+| [[50-producao/20-banco-de-ideias/00-banco-de-ideias-indice|Banco de ideias]] | [[50-producao/20-banco-de-ideias/10-metodo]] |
