@@ -34,6 +34,7 @@ Cada versão é uma **branch** do repositório. A estrutura é a mesma; muda o v
    Sem git, baixe o ZIP: `https://github.com/eueduardocampos/segundo-cerebro-markdown/archive/refs/heads/NOME-DA-BRANCH.zip`
 4. **Leia `10-skills/10-instalar-e-personalizar.md`** da versão baixada e siga cada passo. Ele cuida da cópia, da entrevista de personalização e da verificação.
 5. **Nunca sobrescreva** arquivos da pessoa e **não faça commit** nem crie repositório sem ela pedir.
+6. **No fim da instalação, ofereça a rotina quinzenal**: uma tarefa agendada que, a cada 15 dias, confere se o modelo tem novidades, melhorias ou aprendizados e só mostra, sem aplicar nada sem aprovação. A skill da versão instalada explica como.
 
 ## Passo a passo na mão
 
