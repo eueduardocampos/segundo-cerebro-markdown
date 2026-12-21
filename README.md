@@ -1,51 +1,66 @@
-# Segundo cérebro com Obsidian e Claude Code
+# Segundo cérebro em Markdown, para qualquer IA
 
-*A folder template to build a second brain with Obsidian and Claude Code (in Portuguese).*
+*A plain-Markdown folder template for a second brain that works with any LLM or AI agent (Claude, ChatGPT, Gemini and others) and opens in Obsidian. In Portuguese.*
 
-Uma pasta pronta, em texto, que a sua IA lê antes de trabalhar com você. Você abre a mesma pasta no **Obsidian** (para ver e navegar) e no **Claude Code** (para a IA ler e escrever). É a estrutura que eu mostro nos vídeos do canal.
+Uma pasta pronta, só de texto, que serve para qualquer projeto, trabalho ou área da vida e funciona com **qualquer IA que leia arquivos** (Claude, ChatGPT, Gemini, Cursor, agentes locais). A IA lê as regras da pasta antes de agir, então ela cria, atualiza e organiza arquivos do mesmo jeito toda vez, sem você precisar explicar de novo.
 
-## A ideia em quatro linhas
+## Instalar com a IA (jeito mais fácil)
 
-1. O segundo cérebro é uma **pasta de arquivos no seu computador**. Não é um aplicativo nem um serviço na nuvem.
-2. Tudo é **texto em Markdown**, organizado em blocos numerados. A IA abre o índice, descobre onde está o que precisa e lê só aquele bloco.
-3. O arquivo `CLAUDE.md` na raiz é a **porta de entrada**: toda sessão nova começa por ele, então você nunca precisa explicar tudo de novo.
-4. O que a IA aprendeu com você fica **salvo na pasta**, e não na memória de uma conversa.
+Abra a sua IA com acesso a arquivos (por exemplo, Claude Code, Codex ou Gemini CLI) na pasta onde você quer o seu cérebro e peça:
 
-## Como usar
+> Instale na minha máquina, na pasta de trabalho selecionada, a estrutura inicial do cérebro, seguindo as instruções de: https://github.com/eueduardocampos/segundo-cerebro-markdown/tree/como-instalar
 
-1. Clique em **Use this template** (ou **Code > Download ZIP**) e baixe esta pasta.
+A IA lê a explicação, pergunta qual **versão** combina com você (veja a tabela abaixo), copia a estrutura sem apagar nada seu e faz algumas perguntas para personalizar. O passo a passo dela está em [`10-skills/10-instalar-e-personalizar.md`](10-skills/10-instalar-e-personalizar.md).
+
+## Instalar na mão
+
+1. Clique em **Use this template** (ou **Code > Download ZIP**) e baixe a pasta.
 2. Troque o nome da pasta pelo nome do seu projeto (por exemplo, `meu-cerebro`).
-3. No **Obsidian**: *Abrir pasta como cofre* e escolha a pasta. Ative a **Visualização em gráfico** para ver as notas se ligando.
-4. No **Claude Code** (ou no Claude desktop, na aba de código, com o ambiente **Local**): abra a **mesma pasta**.
-5. Peça ao Claude para personalizar, com os prompts de [`COMO-USAR-COM-O-CLAUDE.md`](COMO-USAR-COM-O-CLAUDE.md).
+3. No **Obsidian**: *Abrir pasta como cofre*. Ative a visualização em gráfico para ver as notas se ligando.
+4. Na sua **IA**: abra a mesma pasta e peça para ela seguir [`10-skills/10-instalar-e-personalizar.md`](10-skills/10-instalar-e-personalizar.md).
 
-Dica: falar em vez de digitar acelera tudo. Eu uso o Wispr Flow para ditar os pedidos ao Claude.
+## A ideia
+
+1. O cérebro é uma **pasta de arquivos no seu computador**, não um aplicativo nem um serviço na nuvem.
+2. **Só existe Markdown (`.md`) dentro dela.** Imagem, vídeo, áudio, PDF, planilha e código vivem em outro lugar, e o caminho de cada um fica registrado aqui.
+3. As pastas têm **números de 10 em 10** (`00`, `10`, `20`...). Precisa de uma pasta entre a `40` e a `50`? Crie a `45`. Sem renumerar nada, para sempre.
+4. A pasta `10-skills/` ensina a IA a criar, atualizar, versionar, nomear e arquivar. Se a regra mudar, você muda o arquivo e a IA passa a seguir a nova.
+5. O `AGENTS.md` da raiz é a **porta de entrada**: toda sessão começa por ele. É o nome que a maioria das ferramentas de IA já procura. Se a sua pedir outro (`CLAUDE.md`, `GEMINI.md`), copie o conteúdo com esse nome.
+6. **Nada sensível mora aqui.** Senha, chave, documento pessoal e dado de terceiros ficam fora. Ver [`10-skills/15-nao-guardar-dado-sensivel.md`](10-skills/15-nao-guardar-dado-sensivel.md).
 
 ## Estrutura
 
-| Bloco | Para que serve |
+| Pasta | Para que serve |
 |---|---|
-| `00-governanca/` | As regras da própria pasta: nomes, numeração, o que pode ficar na raiz e os modelos de cada peça |
-| `01-editoria/` | O coração: posicionamento, público, tom de voz e banco de pautas |
-| `02-marca/` | Identidade visual traduzida do seu design (Figma ou outro): regras de ouro, cores, fontes, caminhos |
-| `03-youtube/` | O canal e uma pasta por vídeo |
-| `04-newsletter/` | Uma pasta por edição e o acervo |
-| `05-redes-sociais/` | Posts, carrosséis e vídeos curtos, uma pasta por peça |
-| `06-produtos/` | O que você vende ou entrega a partir do conteúdo |
-| `07-acervo/` | Mídia que se reaproveita entre peças |
-| `08-metricas/` | O que foi medido e o que funcionou |
-| `10-estudos/` | Pesquisa em andamento, uma pasta por estudo |
-| `11-metodo/` | O passo a passo de produção |
-| `12-sistemas/` | Ferramentas e automações que você usa |
-| `96-repositorios-github/` | Registro dos repositórios de código |
-| `99-obsoletos/` | O que foi descontinuado (a IA só abre se você pedir) |
+| `00-governanca/` | As regras da própria pasta e os modelos de arquivo |
+| `10-skills/` | Os passos que a IA segue para mexer no cérebro |
+| `20-contexto/` | Quem é você ou o projeto: sobre, público, tom de voz, preferências |
+| `30-projetos/` | Uma pasta por projeto ou peça em andamento |
+| `40-conhecimento/` | O que você aprendeu e quer reaproveitar: estudos, referências, métodos |
+| `50-producao/` | O que você produz e entrega, com o passo a passo |
+| `60-recursos/` | Ferramentas, sistemas e o registro dos arquivos que vivem fora do cérebro |
+| `90-arquivo/` | O que ficou obsoleto. A IA só lê se você pedir |
 
-O `09` fica livre de propósito: o conteúdo cresce de `01` até `09` e os blocos de trabalho começam no `10`, então bloco novo nunca obriga a renumerar nada. A estrutura está pensada para quem produz conteúdo; se o seu uso é outro (empresa, estudo, projetos), renomeie os blocos `01` a `09` e mantenha as regras de [`00-governanca/`](00-governanca/00-governanca-indice.md).
+Os nomes são genéricos de propósito. Troque, acrescente e reordene com a skill [`10-skills/70-criar-pasta-nova.md`](10-skills/70-criar-pasta-nova.md).
 
-## Conversacional ou estrutural?
+## Versões disponíveis
 
-Conteúdo **conversacional** ainda está em construção e muda toda hora: fica no chat ou em `10-estudos/`. Conteúdo **estrutural** já foi validado e pode virar rotina: vai para o bloco certo e passa a valer para a IA. Só o estrutural entra nos blocos numerados.
+A `main` é a versão **genérica**. Cada branch abaixo é a mesma estrutura, ajustada para um tipo de uso: perguntas de personalização, pastas de produção e uma skill própria.
+
+| Branch | Para quem |
+|---|---|
+| `main` | Qualquer pessoa ou projeto (genérica) |
+| `para-agencias` | Agências de marketing, design, publicidade e tecnologia |
+| `para-especialistas` | Consultores e profissionais liberais que vendem conhecimento |
+| `para-saas` | Empresas de software como serviço |
+| `para-marcas-pessoais` | Quem constrói uma marca pessoal |
+| `para-youtubers` | Criadores de canal de vídeo |
+| `para-editoras` | Editoras e selos de livros |
+| `para-faculdades` | Instituições de ensino superior |
+| `para-escolas` | Escolas de educação básica |
+| `para-professores` | Professoras e professores |
+| `como-instalar` | Só as instruções de instalação, para a IA escolher a versão |
 
 ## Licença
 
-MIT. Copie, adapte e use como quiser. Feito por [Eduardo Campos](https://eueduardocampos.com.br).
+MIT. Use, copie e adapte à vontade.
