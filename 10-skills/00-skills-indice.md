@@ -24,6 +24,7 @@ Os números pulam de cinco em cinco ou de dez em dez de propósito: dá para enc
 | [[10-skills/65-criar-com-componentes-da-marca]] | Criar qualquer peça para uma marca |
 | [[10-skills/70-criar-pasta-nova]] | Acrescentar uma pasta |
 | [[10-skills/75-registrar-historia]] | Guarda histórias pessoais prontas para virar conteúdo, sem expor outras pessoas. |
+| [[15-expertise/00-expertise-indice]] | Métodos de marca pessoal em passo a passo: posicionamento, histórias, pauta, voz, gancho, convite e métricas |
 | [[10-skills/80-arquivos-que-nao-sao-md]] | Aparecer imagem, vídeo, PDF, planilha ou código |
 | [[10-skills/90-arquivar-obsoleto]] | Aposentar algo que perdeu a validade |
 | [[10-skills/95-conferir-atualizacoes-do-modelo]] | A cada quinzena, ver se o modelo tem novidades |
