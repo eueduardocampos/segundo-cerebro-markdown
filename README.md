@@ -35,6 +35,7 @@ A IA lê a explicação, pergunta qual **versão** combina com você (veja a tab
 | `00-governanca/` | As regras da própria pasta e os modelos de arquivo |
 | `10-skills/` | Os passos que a IA segue para mexer no cérebro |
 | `20-contexto/` | Quem é você ou o projeto: sobre, público, tom de voz, preferências |
+| `25-marca/` | Identidade da marca em texto: regras, tokens e o registro dos componentes |
 | `30-projetos/` | Uma pasta por projeto ou peça em andamento |
 | `40-conhecimento/` | O que você aprendeu e quer reaproveitar: estudos, referências, métodos |
 | `50-producao/` | O que você produz e entrega, com o passo a passo |
