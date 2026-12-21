@@ -18,3 +18,4 @@ Quem é você (ou o projeto), para quem fala e como fala. A IA lê isto antes de
 | [[20-contexto/20-publico]] | Para quem é |
 | [[20-contexto/30-tom-de-voz]] | Como você escreve e fala |
 | [[20-contexto/40-preferencias]] | Regras pessoais que a IA sempre respeita |
+| [[20-contexto/50-disciplinas-e-turmas]] | Disciplinas e turmas |
