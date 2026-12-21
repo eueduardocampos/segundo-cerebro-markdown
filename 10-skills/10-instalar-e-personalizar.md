@@ -1,0 +1,42 @@
+---
+titulo: Skill: instalar e personalizar o cérebro
+tipo: skill
+versao: 1.0
+atualizado: 2026-12-21
+status: skill
+---
+
+# Instalar e personalizar o cérebro
+
+## Quando usar
+
+A pessoa pediu algo como: "Instale na minha máquina, na pasta de trabalho selecionada, a estrutura inicial do cérebro contida em [link deste repositório]".
+
+## Passo a passo
+
+1. **Confirme a pasta de destino.** É a pasta de trabalho selecionada. Diga o caminho em voz alta e liste o que já existe nela.
+2. **Baixe o modelo fora da pasta de destino** (por exemplo, clone ou ZIP numa pasta temporária). Nunca baixe dentro da pasta de trabalho.
+3. **Copie a estrutura** para a pasta de destino, sem a pasta `.git`. Se um arquivo com o mesmo nome já existir, **não sobrescreva**: mostre a lista de conflitos e pergunte.
+4. **Pergunte onde ficarão os arquivos pesados** (vídeos, imagens, PDFs). Esse lugar fica fora do cérebro. Anote o caminho em [[60-recursos/10-registro-de-arquivos-externos]], no campo "Pasta base".
+5. **Faça a entrevista de personalização**, uma pergunta por vez, e só escreva o que a pessoa disse:
+   - Como se chama o projeto e o que ele guarda, em uma frase?
+   - Para quem é, e qual a situação desse público?
+   - Como você fala? (peça um exemplo de texto seu)
+   - Que preferências devo respeitar sempre?
+6. **Preencha** [[20-contexto/10-sobre-o-projeto]], [[20-contexto/20-publico]], [[20-contexto/30-tom-de-voz]] e [[20-contexto/40-preferencias]], e troque `[nome do projeto]` em `AGENTS.md` e [[00-cerebro-indice]].
+7. **Rode a verificação**: nenhum arquivo que não seja `.md` dentro da pasta (exceto os permitidos em [[00-governanca/20-estrutura-da-raiz]]), nenhum link quebrado, nenhum dado sensível.
+8. **Explique como abrir no Obsidian**: *Abrir pasta como cofre* e escolher a pasta.
+9. **Resuma** o que foi criado e o que ficou em branco. Não faça commit nem inicie repositório sem a pessoa pedir.
+
+## Checklist final
+
+- [ ] Nada foi sobrescrito.
+- [ ] O caminho da pasta base de arquivos está registrado.
+- [ ] Os quatro arquivos de contexto estão preenchidos com palavras da pessoa.
+- [ ] Os links do índice funcionam.
+
+## Erros comuns
+
+- Preencher o contexto com suposições. Pergunte.
+- Copiar o `.git` do modelo para a pasta da pessoa.
+- Guardar na pasta um arquivo pesado "só por enquanto".
