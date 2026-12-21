@@ -25,7 +25,7 @@ Você vai escrever uma peça (post, roteiro, carrossel, legenda, fala) e quer um
 7. **Movimento 5, a prova:** um caso real anonimizado, uma demonstração, um antes e depois ou uma relação clara de causa e efeito. Nunca depoimento vazio.
 8. **Movimento 6, a frase de tese:** curta, densa e que dê vontade de salvar. Teste: só você diria isso?
 9. **Movimento 7, o convite**, proporcional ao momento ([[15-expertise/80-cta-natural]]).
-10. **Adapte ao canal sem copiar de um para outro.** A ordem é a mesma, o tamanho de cada movimento muda. Vídeo curto (30 a 60 segundos): gancho visual nos primeiros segundos, diagnóstico, solução mostrada, clímax com a frase mais densa, convite indireto. Carrossel (8 a 12 telas): cada tela com uma função; capa e afirmação de autoridade escritas primeiro. Legenda: a primeira linha é a única visível sem clique e aprofunda a tese em vez de repetir a arte. Rede profissional: primeira linha densa, parágrafos de duas a quatro linhas, link nos comentários. Rede de textos curtos: tese em uma ou duas frases, sem link e sem hashtag. Stories: um objetivo por sequência e um slide por ideia.
+10. **Adapte ao canal sem copiar de um para outro.** A ordem é a mesma, o tamanho de cada movimento muda. Vídeo curto (30 a 60 segundos): gancho visual nos primeiros segundos, diagnóstico, solução mostrada, clímax com a frase mais densa, convite indireto. Carrossel (de 8 a 12 telas, quando o objetivo é mostrar método em profundidade): cada tela com uma função; capa e afirmação de autoridade escritas primeiro. Legenda: a primeira linha é a única visível sem clique e aprofunda a tese em vez de repetir a arte. Rede profissional: primeira linha densa, parágrafos de duas a quatro linhas, link nos comentários. Rede de textos curtos: tese em uma ou duas frases, sem link e sem hashtag. Stories: um objetivo por sequência e um slide por ideia.
 11. **Na fala,** use a versão oral: reenquadre a premissa da pergunta antes de responder, avise com leveza que vem uma opinião contrária, explique por analogia de cotidiano, e retome o exemplo anterior no fim.
 12. **Reescreva ao adaptar.** Adaptar não é cortar: um vídeo não vira carrossel por recorte.
 
@@ -48,4 +48,4 @@ Você vai escrever uma peça (post, roteiro, carrossel, legenda, fala) e quer um
 
 ## De onde vem
 
-Padrão observado na análise de peças de alto desempenho em vários canais e em falas de aula, entrevista e demonstração de um mesmo criador.
+Padrão recorrente em peças de bom desempenho em vários canais.

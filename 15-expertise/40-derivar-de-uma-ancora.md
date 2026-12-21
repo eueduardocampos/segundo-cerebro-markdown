@@ -20,10 +20,10 @@ Você tem um conteúdo base (ensaio, reunião, palestra, vídeo) e quer transfor
 2. **Fixe o conjunto padrão de derivados**, por exemplo quatro: texto denso para a rede profissional, frases curtas para a rede de textos curtos, roteiro de vídeo curto e carrossel ou trecho de newsletter.
 3. **Separe papéis entre assistentes:** um que planeja canais, um guardião de voz e contexto, um que formata para cada canal, um que escreve o briefing curto para a equipe. Um só assistente para tudo devolve conteúdo raso.
 4. **Monte o contexto em texto simples, fora de qualquer ferramenta,** organizado por índices (quem sou, como penso, ofertas, conteúdos publicados). Assim você troca de ferramenta e a memória continua.
-5. **Comece pelo formato mais denso e gere só uma peça** para validar a voz. Corrija com feedback explícito e com o motivo ("não cito dado que eu não apurei", "não falo de empresa minha no perfil pessoal") antes de gerar o lote.
+5. **Comece pelo formato mais denso e gere só uma peça** para validar a voz. Corrija com feedback explícito e com o motivo (por exemplo, que você não cita dado que não apurou ou que não fala de empresa no perfil pessoal) antes de gerar o lote.
 6. **Aplique a regra da camada:** a legenda aprofunda o vídeo, o e-mail aprofunda o feed, o post curto é o gancho do ensaio, o ensaio é o texto-fonte. Se o derivado só repete, descarte.
-7. **Para vídeo curto, inclua no pedido as suas restrições de produção:** "gravo com celular", "edito sozinho em editor simples", "até 35 segundos", "gancho nos três primeiros segundos".
-8. **Para carrossel,** peça de cinco a sete telas com pouco texto. Se gerar imagem com IA, gere só o objeto e o fundo e aplique o texto depois em uma ferramenta de design, porque texto dentro de imagem gerada sai instável.
+7. **Para vídeo curto, inclua no pedido as suas restrições de produção:** "gravo com o celular", "edito sozinho em editor simples", duração máxima do vídeo, "gancho nos três primeiros segundos".
+8. **Para carrossel,** peça uma quantidade de telas compatível com o objetivo (de cinco a doze), com pouco texto. Se gerar imagem com IA, gere só o objeto e o fundo e aplique o texto depois em uma ferramenta de design, porque texto dentro de imagem gerada sai instável.
 9. **Antes de cada peça, escreva o briefing em camadas:** quem assina, canal, objetivo, tema, fonte de verdade e grau comercial; depois a tese, a contra-tese (o clichê que você contraria), o público específico e o ângulo. Avalie com perguntas objetivas: a tese serviria a qualquer pessoa do seu ramo? Há uma virada real? A capa funciona sem a legenda?
 10. **Depois de aprovada, registre:** tema, tese, gancho, formato, resultado e lição de tom. Quando corrigir um texto na mão, diga à IA por que corrigiu. É o que faz o assistente aprender.
 
@@ -44,4 +44,4 @@ Você tem um conteúdo base (ensaio, reunião, palestra, vídeo) e quer transfor
 
 ## De onde vem
 
-Padrão observado em fluxos de produção de conteúdo de criadores que gravam e editam sozinhos.
+Padrão recorrente em fluxos de produção de conteúdo de quem grava e edita sozinho.

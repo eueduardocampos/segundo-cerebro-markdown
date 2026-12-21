@@ -43,4 +43,4 @@ Você vai escrever (ou planejar) uma newsletter ou um e-mail de conteúdo e quer
 
 ## De onde vem
 
-Padrão observado na escrita de newsletters pequenas de criadores. Taxas de abertura e de clique, segmentação e automações não aparecem nas fontes e ficam a cargo de quem instala.
+Padrão recorrente na escrita de newsletters pequenas de especialistas.

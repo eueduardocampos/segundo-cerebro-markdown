@@ -45,4 +45,4 @@ Você vai definir (ou rever) sobre o que a pessoa fala, o que ela nunca diz e se
 
 ## De onde vem
 
-Padrão observado em auditorias de posicionamento de marcas pessoais que partiram do próprio acervo de falas e textos.
+Padrão recorrente em auditorias de posicionamento de marcas pessoais a partir do próprio acervo de textos e falas.

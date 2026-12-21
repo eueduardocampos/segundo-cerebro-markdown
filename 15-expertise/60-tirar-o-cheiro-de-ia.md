@@ -24,7 +24,7 @@ Um texto gerado ou revisado por IA vai ser publicado em nome de uma pessoa, e vo
 6. **Feche sem pergunta genérica ao leitor e sem frase de efeito.** Termine com a ação concreta.
 7. **Ancore em fatos próprios e recentes** (um evento da semana, uma tela, uma pasta) e use primeira pessoa e marcas de fala natural.
 8. **Varie o molde numa série:** tamanho, abertura e fecho. Cinco peças com a mesma estrutura em três blocos e o mesmo final denunciam a máquina.
-9. **Reescreva sem cortar conteúdo útil.** Cortar de 15% a 30% de enchimento costuma ser ótimo. Rode a varredura de novo. Uma meta razoável: no máximo três achados leves por mil palavras e nenhum traço longo.
+9. **Reescreva sem cortar conteúdo útil.** Cortar enchimento costuma melhorar o texto. Rode a varredura de novo. Uma meta razoável: poucos achados leves por mil palavras e nenhum traço longo.
 10. **Guarde a lista de vocabulário e de padrões num arquivo** e rode antes de publicar. Atualize datas sem inventar dado novo.
 
 ## Checklist final
@@ -44,4 +44,4 @@ Um texto gerado ou revisado por IA vai ser publicado em nome de uma pessoa, e vo
 
 ## De onde vem
 
-Padrão observado na revisão de acervos de blog e de séries de posts escritos com apoio de IA.
+Padrão recorrente na revisão de acervos e de séries de posts escritos com apoio de IA.

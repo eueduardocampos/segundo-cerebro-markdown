@@ -22,7 +22,7 @@ Você quer transformar o trabalho real (reuniões, aulas, erros, decisões) em m
 4. **Passe cada episódio por cinco perguntas:** o que eu não sabia? Onde isso travou meu trabalho? Qual o conceito mínimo que destravou? Como isso virou um truque operacional? Como alguém sem a minha formação aplica?
 5. **Ouça a si mesmo.** Releia transcrições de aulas e podcasts à procura das explicações que você dá sem hesitar. As explicações que saem fáceis de você costumam ser as que outras pessoas mais precisam. Cada uma pode virar uma peça antes de você concluir que falta assunto.
 6. **Use formatos narrativos que pedem história:** o processo invisível, a frase que marcou e o que ela mudou, a quebra de expectativa, o maior erro que você cometeu (erro de sistema, não de esforço), a origem contada com a dúvida e o medo incluídos.
-7. **Quando o insight nasce da escuta de outra pessoa**, registre como "enquanto eu ouvia isto, percebi aquilo". A fonte é a escuta, não a preparação.
+7. **Quando o insight nasce da escuta de outra pessoa**, registre como "enquanto eu ouvia isto, percebi aquilo". O ponto de partida é a escuta, não o planejamento.
 8. **Mantenha uma tabela de repertório** com data, tema, lição e formato possível.
 9. **Revise tudo antes de publicar:** fato, identificação e se a lição está clara para quem lê.
 
@@ -43,4 +43,4 @@ Você quer transformar o trabalho real (reuniões, aulas, erros, decisões) em m
 
 ## De onde vem
 
-Padrão observado em rotinas de criadores que registram o dia de trabalho para gerar conteúdo.
+Padrão recorrente em rotinas de criadores que registram o dia de trabalho para gerar conteúdo.

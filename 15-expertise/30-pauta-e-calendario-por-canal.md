@@ -18,10 +18,10 @@ Você vai planejar um período de conteúdo (duas semanas ou um mês) antes de e
 
 1. **Dê contexto ao assistente de planejamento:** mês e ano exatos, público, objetivo do período, canais e os temas que você já aborda. Citar o ano evita que o modelo chute datas de períodos antigos.
 2. **Se a sua voz ainda não está documentada**, peça antes uma leitura do seu site e dos textos publicados (tom, vocabulário usado e evitado). Valide o resultado antes de seguir.
-3. **Peça a pauta em tabela, com colunas fixas:** dia, horário, canal, formato, temperatura do público (quem já segue, quem chegou agora, tráfego pago), etapa do funil (topo, meio, fundo), persona, tema e uma abordagem de poucas linhas.
+3. **Peça a pauta em tabela, com colunas fixas:** dia, horário, canal, formato, temperatura do público (quem já segue, quem chegou agora ou quem veio de tráfego pago), etapa do funil (topo, meio, fundo), persona, tema e uma abordagem de poucas linhas.
 4. **Importe numa planilha e corrija as datas reais.** O assistente costuma numerar "dia 1, dia 2". Crie filtros por canal.
 5. **Reorganize por canal.** Cada canal tem lógica própria (blog, newsletter, rede profissional, rede de textos curtos, rede de fotos e vídeos).
-6. **Para incluir um canal novo**, descreva a quantidade e a restrição (por exemplo, dezoito frases de até 180 caracteres) e peça que reforce as editorias já definidas.
+6. **Para incluir um canal novo**, descreva a quantidade e a restrição (por exemplo, um número de frases com um limite de caracteres cada) e peça que reforce as editorias já definidas.
 7. **Revise só a arquitetura:** distribuição, formatos e canais. Não leia texto nesta etapa.
 8. **Ensine ao assistente o seu formato de tabela uma vez**, para não repetir a explicação.
 9. **Ajuste a cadência à sua capacidade real.** Séries curtas e frequentes e constância mensal sustentam mais alcance do que picos isolados.
@@ -45,4 +45,4 @@ Você vai planejar um período de conteúdo (duas semanas ou um mês) antes de e
 
 ## De onde vem
 
-Padrão observado em demonstrações de planejamento editorial em lote feitas com assistentes de IA, para perfis pessoais e para marcas.
+Padrão recorrente no planejamento editorial em lote com assistentes de IA.
