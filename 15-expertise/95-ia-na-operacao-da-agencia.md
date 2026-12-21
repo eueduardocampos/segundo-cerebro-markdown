@@ -19,7 +19,7 @@ Você vai ensinar a IA a trabalhar como a sua agência trabalha, escolher ferram
 1. **Comece pela inteligência humana.** Descreva como você pensa, decide e faz. A ferramenta pode ser trocada, o seu método não.
 2. **Ensine só o que é diferente da média.** Não explique o que é uma página de captação. Explique o que torna a sua melhor que a do mercado.
 3. **Separe assistentes por papel:** um para arquitetura e planejamento, outro que escreve com a voz do negócio, outro que ajusta ao formato de cada canal. Chame vários na mesma conversa, em sequência.
-4. **Alimente cada assistente** com processos, casos, o que funciona e o que não funciona, referências do mercado e descrições de cargos. Rotule cada documento como interno, externo ou referência.
+4. **Alimente cada assistente** com processos, casos, acertos e fracassos, referências do mercado e descrições de cargos. Rotule cada documento como interno, externo ou referência.
 5. **Dê contexto ao perguntar:** seu papel, a equipe que você tem, o orçamento. Uma agência sem designer recebe respostas diferentes de uma com designer.
 6. **Seja tão detalhado no briefing para a IA quanto seria para uma pessoa** ([[15-expertise/20-briefing-e-estrategia-antes-do-job]]).
 7. **Escolha a ferramenta perguntando "como uma pessoa faria esta tarefa?"** e não pela moda do momento.
