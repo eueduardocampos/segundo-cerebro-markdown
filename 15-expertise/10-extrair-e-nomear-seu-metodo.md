@@ -21,11 +21,11 @@ Uma pessoa sabe fazer algo muito bem, mas não consegue explicar em passos. Use 
 3. **Extraia com perguntas fixas, não com "conte o que você sabe".** Peça um caso típico, depois o último caso real, depois um caso incomum. Para cada afirmação, pergunte por que, como, quando e se vale sempre. Um assistente de IA pode conduzir essa entrevista, mas quem decide o que importa é o especialista.
 4. **Reconstrua dois casos críticos:** um que deu muito certo e um que deu errado. Em cada ponto de decisão, anote que sinais a pessoa viu, o que um iniciante deixaria passar e que alternativas ela descartou.
 5. **Capture o que não se explica observando o fazer.** Grave a pessoa resolvendo um problema real em voz alta, ou peça que alguém simule ser o cliente com pouca informação. A ordem dos pedidos dela revela a estratégia de raciocínio.
-6. **Dê nome primeiro por imagem, depois por modelo.** Comece com uma metáfora que aproxima duas áreas distantes, depois compare o que se parece e o que não se parece, e só então escreva o modelo em etapas. Uma mentora de carreira pode partir de "reformar uma casa habitada" e chegar a um processo de quatro etapas.
+6. **Dê nome primeiro por imagem, depois por modelo.** Comece com uma metáfora que aproxima duas áreas distantes, depois compare o que se parece e o que não se parece, e só então escreva o modelo em etapas. Uma mentora de carreira pode comparar seu processo a um mapa de trilha e chegar a um modelo de quatro etapas.
 7. **Estruture cada etapa:** o que entra, o que sai, em que condições vale, em quais não vale e que sinal indica que dá para avançar. Registre também o porquê e o ponto em que o método difere da média do mercado.
 8. **Teste com pessoas diferentes do autor.** Peça que alguém use o método num caso real e explique de volta o que entendeu. Corrija o que foi mal entendido. Em áreas que o autor não domina, valide com quem domina.
-9. **Guarde em texto simples, com índice e histórico**, em [[40-conhecimento/00-conhecimento-indice]]. Quem controla o arquivo controla o patrimônio.
-10. **Aceite a fronteira.** O que resiste a virar texto (intuição fina, sentido de momento) se passa por prática acompanhada e casos comentados. Isso não é falha do método.
+9. **Guarde em texto simples, com índice e histórico**, em [[40-conhecimento/00-conhecimento-indice]]. Escolha um formato que você consiga levar para qualquer ferramenta.
+10. **Aceite a fronteira.** O que resiste a virar texto (intuição fina, sentido de momento) se passa por prática acompanhada e casos comentados. Faz parte da natureza desse tipo de saber.
 
 ## Checklist final
 
@@ -46,4 +46,4 @@ Uma pessoa sabe fazer algo muito bem, mas não consegue explicar em passos. Use 
 
 ## De onde vem
 
-Padrão observado em mentorias com consultores e profissionais liberais que queriam transformar a prática em método ensinável.
+Padrão recorrente no trabalho com consultores e profissionais liberais que querem transformar a prática em método ensinável.

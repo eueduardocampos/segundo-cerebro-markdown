@@ -31,7 +31,7 @@ Esta pasta recebeu o número `15` para mostrar a regra de encaixe de [[10-skills
 | [[15-expertise/50-conteudo-de-autoridade]] | Planejar conteúdo que prova o método |
 | [[15-expertise/60-programa-de-mentoria-em-grupo]] | Montar ou reorganizar um acompanhamento em grupo |
 | [[15-expertise/70-produtos-pequenos-de-um-metodo-grande]] | Criar portas de entrada a partir de um programa grande |
-| [[15-expertise/80-diagnostico-pago]] | Conduzir a primeira sessão paga e a conversa que leva até ela |
+| [[15-expertise/80-diagnostico-pago]] | Conduzir a primeira sessão paga de diagnóstico |
 | [[15-expertise/90-ensinar-quem-depende-de-voce]] | Liberar tempo documentando e ensinando |
 | [[15-expertise/95-ensinar-o-metodo-a-um-assistente-de-ia]] | Fazer a IA trabalhar como você |
 

@@ -45,4 +45,4 @@ O especialista tem método e quer organizar o que vende, da porta de entrada ao 
 
 ## De onde vem
 
-Padrão observado na montagem de uma sequência de ofertas de um consultor que atende especialistas, do conteúdo gratuito ao acompanhamento de longo prazo.
+Padrão recorrente na montagem de sequências de ofertas por especialistas que vendem conhecimento.

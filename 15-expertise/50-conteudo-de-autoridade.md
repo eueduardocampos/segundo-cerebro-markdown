@@ -46,4 +46,4 @@ Você vai planejar ou escrever conteúdo cujo objetivo é provar o método do es
 
 ## De onde vem
 
-Padrão observado em entrevistas, aulas e conteúdos de um consultor que ensina especialistas a construir autoridade.
+Padrão recorrente na produção de conteúdo de autoridade por especialistas.

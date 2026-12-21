@@ -22,7 +22,7 @@ Você responde as mesmas perguntas de clientes ou da equipe o tempo todo e quer 
 4. **Grave você respondendo cada uma**, guarde o vídeo e registre o link numa planilha ou num índice.
 5. **Divida em microaulas de um tema cada**, de um a dez minutos, em mais de um formato (vídeo, texto, áudio, transcrição).
 6. **Ensine o cliente a fazer o que é repetitivo.** Menos chamados, mais satisfação, menos horas suas.
-7. **Escale pelo fundo, não só pela largura.** Há duas formas de crescer um contrato: fazer mais coisas ou aprofundar o que você faz. Use o tempo liberado para análise e decisão.
+7. **Cresça também em profundidade.** Há duas formas de ampliar um contrato: fazer mais coisas ou aprofundar o que você já faz. Use o tempo liberado para análise e decisão.
 8. **Coloque as pessoas no papel de professor.** Peça que alguém ensine uma tarefa a você: isso mostra se a pessoa tem sistema e valoriza aprender.
 9. **Crie cultura de ensino com um grupo pequeno e real**, com número limitado de vagas que de fato exista.
 
@@ -34,11 +34,11 @@ Você responde as mesmas perguntas de clientes ou da equipe o tempo todo e quer 
 
 ## Erros comuns
 
-- Achar que ensinar o cliente faz ele ir embora com o conhecimento. Quem fica associado ao tema é quem ensina.
+- Achar que ensinar o cliente faz ele ir embora com o conhecimento. Quem ensina sobre um tema tende a ficar associado a ele.
 - Microgerenciar em vez de olhar o padrão.
 - Comprar uma plataforma cara antes de organizar o conteúdo.
 - Vagas limitadas de mentira: viram urgência artificial.
 
 ## De onde vem
 
-Padrão observado em palestras e conversas sobre como especialistas e equipes pequenas liberam tempo documentando e ensinando.
+Padrão recorrente em especialistas e equipes pequenas que liberam tempo documentando e ensinando.

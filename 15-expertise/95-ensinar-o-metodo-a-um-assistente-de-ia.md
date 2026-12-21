@@ -38,9 +38,9 @@ Você quer que a IA responda, escreva ou conduza como você faria. Use depois de
 - Esperar que a IA tenha banco de dados e memória perfeita do que você enviou.
 - Treinar com tudo, sem curadoria.
 - Pedir à IA algo que você não sabe briefar.
-- Achar que o recurso em si é o diferencial: ele deixa de ser em poucas semanas. O que dura é o seu método.
+- Achar que o recurso em si é o diferencial: ele deixa de ser em poucas semanas.
 - Entregar ao cliente algo que ele faria sozinho, sem mostrar o diferencial do como e do porquê.
 
 ## De onde vem
 
-Padrão observado em mentorias sobre como treinar assistentes de IA com a forma de pensar de um especialista.
+Padrão recorrente no uso de IA por especialistas para replicar a própria forma de pensar.

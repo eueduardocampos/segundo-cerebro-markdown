@@ -25,7 +25,7 @@ A pessoa quer saber o que faz especialmente bem, onde perde tempo e o que pode a
 7. **Sintetize num documento longo** com o retrato de como você trabalha: talentos aplicáveis, o que pode escalar, ensinar ou automatizar, o que pode virar produto, conteúdo ou assistente. Revise e salve fora da conversa.
 8. **Na segunda parte, cace gargalos e desperdícios.** Classifique cada problema em automatizar, delegar ou eliminar. Para cada item automatizável, peça tipos de ferramenta e uma primeira ação. Julgue se a ação faz sentido, e não se você já conhece a ferramenta.
 9. **Simule uma rotina ideal** com os gargalos tratados e teste contra a sua agenda real da semana.
-10. **Monte um assistente pessoal** com os dois documentos, a lista das ferramentas que você já usa (para ele não sugerir o que você não usa) e o formato de resposta que você prefere.
+10. **Monte um assistente pessoal** com o retrato de como você trabalha e a lista de gargalos, a lista das ferramentas que você já usa (para ele não sugerir o que você não usa) e o formato de resposta que você prefere.
 
 ## Checklist final
 
@@ -43,4 +43,4 @@ A pessoa quer saber o que faz especialmente bem, onde perde tempo e o que pode a
 
 ## De onde vem
 
-Padrão observado em sessões de mentoria sobre autoconhecimento profissional guiado por IA.
+Padrão recorrente em exercícios de autoconhecimento profissional guiados por IA.

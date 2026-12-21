@@ -16,7 +16,7 @@ Você vai montar ou reorganizar um acompanhamento em grupo e quer que ele funcio
 
 ## Passo a passo
 
-1. **Defina o propósito em poucas palavras** (por exemplo: aprender, conectar e crescer) e use como filtro de decisão.
+1. **Defina o propósito em poucas palavras** em duas ou três palavras e use como filtro de decisão.
 2. **Fixe a cadência e a pontualidade.** Encontro no mesmo dia e horário. Entre cedo e use a primeira meia hora para conversar com quem chega.
 3. **Grave, transcreva e disponibilize tudo**, com materiais anexos. Ofereça um assistente de IA que conversa com as transcrições, para a dúvida ser tirada na hora em que surge.
 4. **Faça um onboarding individual curto** com formulário prévio. Ele calibra o nível: no mesmo grupo há quem nunca usou IA e quem já constrói integrações.
@@ -46,4 +46,4 @@ Você vai montar ou reorganizar um acompanhamento em grupo e quer que ele funcio
 
 ## De onde vem
 
-Padrão observado na condução de comunidades de mentoria em grupo para profissionais que estavam aprendendo a usar IA.
+Padrão recorrente em programas de acompanhamento em grupo para profissionais que aprendem IA.

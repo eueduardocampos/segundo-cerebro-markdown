@@ -1,18 +1,18 @@
 ---
-titulo: Skill: diagnóstico pago e primeira conversa
+titulo: Skill: diagnóstico pago
 tipo: skill
 versao: 1.0
 atualizado: 2026-12-21
 status: ativo
 ---
 
-# Diagnóstico pago e primeira conversa
+# Diagnóstico pago
 
 ← [[15-expertise/00-expertise-indice]]
 
 ## Quando usar
 
-Um possível cliente chegou confuso sobre o que priorizar e você vai conduzir a primeira sessão paga, ou preparar a conversa que leva até ela.
+Um possível cliente chegou confuso sobre o que priorizar e você vai conduzir a primeira sessão paga.
 
 ## Passo a passo
 
@@ -46,4 +46,4 @@ Um possível cliente chegou confuso sobre o que priorizar e você vai conduzir a
 
 ## De onde vem
 
-Padrão observado na oferta de sessões curtas de diagnóstico a especialistas. Há pouco material sobre roteiro de venda propriamente dito: cadência de retorno, negociação e fechamento ficam a cargo de quem instala.
+Padrão recorrente em ofertas de diagnóstico curto para especialistas.

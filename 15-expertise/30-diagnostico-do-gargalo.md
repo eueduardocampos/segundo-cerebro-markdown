@@ -18,14 +18,14 @@ Um especialista descreveu a situação dele (como atende, como produz conteúdo,
 
 1. **Leia o contexto inteiro antes de opinar.**
 2. **Anote o que a pessoa acha que é o problema e trate como sintoma.** Um mapa de sintomas:
-   - "Não sei o que postar", "começo e não termino", "a IA devolve texto genérico": o conhecimento nunca foi organizado para fora da cabeça.
-   - "Posto e não converto", "me acham bom, mas não referência", "meu material parece amador": a percepção do mercado não acompanha a profundidade real.
-   - "Tudo depende de mim", "mais clientes, mais trabalho", "tenho método e não sei virar produto": falta um sistema que execute o método sem a presença dela.
+   - Relatos como falta de assunto, projetos começados e não terminados, ou respostas genéricas da IA: o conhecimento nunca foi organizado para fora da cabeça (frente 1, conhecimento).
+   - Relatos como postar sem converter, ser visto como bom mas não como referência, ou materiais com aparência amadora: a percepção do mercado não acompanha a profundidade real (frente 2, percepção).
+   - Relatos como depender de si para tudo, trabalhar mais a cada cliente novo, ou ter método e não saber virar produto: falta um sistema que execute o método sem a presença da pessoa (frente 3, sistema).
 3. **Aplique perguntas de mapeamento nas três frentes.** Existe um acervo organizado do que já ensinou? O conteúdo parte de um sistema ou da inspiração do dia? Quem vê o conteúdo pela primeira vez entende qual é o seu território? O negócio continuaria funcionando se você ficasse um mês sem atender? Alguma parte do método já roda sozinha?
-4. **Localize o gargalo principal**, mesmo que a pessoa acredite que está em outra frente. Quem quer começar pela tecnologia raramente tem o método escrito, e quem quer começar pela imagem raramente tem conteúdo com profundidade.
+4. **Localize o gargalo principal:** é a frente em que a maioria das respostas aponta falta, mesmo que a pessoa acredite que está em outra frente. Quem quer começar pela tecnologia raramente tem o método escrito, e quem quer começar pela imagem raramente tem conteúdo com profundidade.
 5. **Respeite a ordem de ataque:** primeiro organizar o que se sabe, depois tornar visível o que se sabe, depois automatizar o que se faz. Nunca inverta, mesmo que o cliente peça.
-6. **Procure padrões combinados.** Vitrine sem estoque: investiu em presença antes de organizar o conhecimento, atrai e não converte. Ferramenta sem método: automatizou algo que não está estruturado. Talento invisível: o conhecimento é sólido e o mercado não percebe.
-7. **Escreva o diagnóstico em formato fixo:** situação em três ou quatro frases; gargalo principal; por quê (causa estrutural); padrão identificado, se houver; sequência de três passos concretos; o que não fazer agora e por quê; resultado esperado em um prazo.
+6. **Procure combinações comuns.** Investiu em presença antes de organizar o conhecimento: atrai e não converte. Automatizou algo que não está estruturado: funciona, mas não entrega valor. Tem conhecimento sólido e o mercado não percebe o nível.
+7. **Escreva o diagnóstico em formato fixo:** situação em três ou quatro frases; gargalo principal; por quê (causa estrutural); combinação identificada, se houver; sequência de três passos concretos; o que não fazer agora e por quê; resultado esperado em um prazo.
 8. **Entregue uma direção, não um menu.** Quem chega confuso precisa sair sabendo qual é o primeiro passo e a razão dele.
 
 ## Checklist final
@@ -47,4 +47,4 @@ Um especialista descreveu a situação dele (como atende, como produz conteúdo,
 
 ## De onde vem
 
-Padrão observado em diagnósticos de consultores, mentores e educadores que travaram no crescimento.
+Padrão recorrente em diagnósticos de consultores, mentores e educadores que travaram no crescimento.
