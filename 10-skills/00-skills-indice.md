@@ -26,5 +26,6 @@ Os números pulam de cinco em cinco ou de dez em dez de propósito: dá para enc
 | [[10-skills/75-acompanhar-titulo]] | Mantém a trilha de um livro do original ao lançamento, sem expor contratos nem dados de autores. |
 | [[10-skills/80-arquivos-que-nao-sao-md]] | Aparecer imagem, vídeo, PDF, planilha ou código |
 | [[10-skills/90-arquivar-obsoleto]] | Aposentar algo que perdeu a validade |
+| [[10-skills/95-conferir-atualizacoes-do-modelo]] | A cada quinzena, ver se o modelo tem novidades |
 
 Regra desta pasta: **só Markdown**. Se uma skill precisar de um script ou de um arquivo de outro formato, ele vive fora e o caminho fica em [[60-recursos/10-registro-de-arquivos-externos]].
