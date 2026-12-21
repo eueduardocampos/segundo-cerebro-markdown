@@ -23,7 +23,11 @@ A pessoa pediu algo como: "Instale na minha máquina, na pasta de trabalho selec
    - Para quem é, e qual a situação desse público?
    - Como você fala? (peça um exemplo de texto seu)
    - Que preferências devo respeitar sempre?
-6. **Preencha** [[20-contexto/10-sobre-o-projeto]], [[20-contexto/20-publico]], [[20-contexto/30-tom-de-voz]] e [[20-contexto/40-preferencias]], e troque `[nome do projeto]` em `AGENTS.md` e [[00-cerebro-indice]].
+   - O que o produto faz e para quem?
+   - Quais são os planos e o que muda entre eles? (sem preços internos)
+   - Quais as dúvidas mais comuns de quem usa?
+   - Como as versões são anunciadas hoje?
+6. **Preencha** [[20-contexto/50-produto-e-publico]], [[20-contexto/10-sobre-o-projeto]], [[20-contexto/20-publico]], [[20-contexto/30-tom-de-voz]] e [[20-contexto/40-preferencias]], e troque `[nome do projeto]` em `AGENTS.md` e [[00-cerebro-indice]].
 7. **Rode a verificação**: nenhum arquivo que não seja `.md` dentro da pasta (exceto os permitidos em [[00-governanca/20-estrutura-da-raiz]]), nenhum link quebrado, nenhum dado sensível.
 8. **Explique como abrir no Obsidian**: *Abrir pasta como cofre* e escolher a pasta.
 9. **Resuma** o que foi criado e o que ficou em branco. Não faça commit nem inicie repositório sem a pessoa pedir.
