@@ -14,4 +14,6 @@ O que você produz e entrega (textos, aulas, relatórios, peças) e o **passo a 
 
 | Tipo | Método |
 |---|---|
-| (nenhum ainda) | |
+| [[50-producao/10-planejamento-pedagogico/00-planejamento-pedagogico-indice|Planejamento pedagógico]] | [[50-producao/10-planejamento-pedagogico/10-metodo]] |
+| [[50-producao/20-comunicacao-com-familias/00-comunicacao-com-familias-indice|Comunicação com as famílias]] | [[50-producao/20-comunicacao-com-familias/10-metodo]] |
+| [[50-producao/30-rotinas-da-escola/00-rotinas-da-escola-indice|Rotinas da escola]] | [[50-producao/30-rotinas-da-escola/10-metodo]] |
