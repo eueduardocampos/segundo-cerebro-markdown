@@ -14,4 +14,5 @@ O que você produz e entrega (textos, aulas, relatórios, peças) e o **passo a 
 
 | Tipo | Método |
 |---|---|
-| (nenhum ainda) | |
+| [[50-producao/10-conteudo-por-canal/00-conteudo-por-canal-indice|Conteúdo por canal]] | [[50-producao/10-conteudo-por-canal/10-metodo]] |
+| [[50-producao/20-banco-de-historias/00-banco-de-historias-indice|Banco de histórias]] | [[50-producao/20-banco-de-historias/10-metodo]] |
