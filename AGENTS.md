@@ -25,6 +25,7 @@ Cada ação tem um passo a passo em `10-skills/`. Leia a skill correspondente an
 | Criar uma pasta nova | [[10-skills/70-criar-pasta-nova]] |
 | Lidar com imagem, vídeo, PDF, planilha, código | [[10-skills/80-arquivos-que-nao-sao-md]] |
 | Aposentar um arquivo | [[10-skills/90-arquivar-obsoleto]] |
+| Conferir se o modelo tem novidades (a cada quinzena) | [[10-skills/95-conferir-atualizacoes-do-modelo]] |
 
 ## Regras que valem sempre
 
