@@ -35,3 +35,10 @@ Cada ação tem um passo a passo em `10-skills/`. Leia a skill correspondente an
 - Pergunte antes de apagar, mover ou renomear em quantidade.
 - Não faça commit nem envie nada para fora sem eu pedir.
 - `90-arquivo/` só se lê quando eu pedir.
+
+## Esta versão: para-agencias
+
+Feita para agências de marketing, design, publicidade e tecnologia.
+
+- Neste cérebro, um projeto é uma conta de cliente, uma campanha ou uma entrega. A pasta leva o **código do cliente** (uma sigla ou apelido combinado), nunca o nome real.
+- Antes de gravar qualquer coisa, aplique [[10-skills/75-documentar-cliente-sem-expor]] e [[10-skills/15-nao-guardar-dado-sensivel]].
