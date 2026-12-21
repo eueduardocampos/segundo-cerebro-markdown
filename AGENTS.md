@@ -35,3 +35,10 @@ Cada ação tem um passo a passo em `10-skills/`. Leia a skill correspondente an
 - Pergunte antes de apagar, mover ou renomear em quantidade.
 - Não faça commit nem envie nada para fora sem eu pedir.
 - `90-arquivo/` só se lê quando eu pedir.
+
+## Esta versão: para-youtubers
+
+Feita para criadores de canal de vídeo.
+
+- Neste cérebro, um projeto é um vídeo. Cada vídeo é uma pasta com data (`AAAA-MM-DD-titulo`) com o texto da ideia, roteiro e publicação. O vídeo em si vive fora do cérebro.
+- Antes de gravar qualquer coisa, aplique [[10-skills/75-criar-pasta-de-video]] e [[10-skills/15-nao-guardar-dado-sensivel]].
