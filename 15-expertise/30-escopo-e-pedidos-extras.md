@@ -42,4 +42,4 @@ Você vai escrever o escopo de uma proposta, ou um cliente em andamento pediu al
 
 ## De onde vem
 
-Padrão observado em conversas sobre gestão de agências de porte pequeno.
+Padrão recorrente na gestão de escopo em agências de porte pequeno.

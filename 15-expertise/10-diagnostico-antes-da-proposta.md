@@ -46,4 +46,4 @@ Um cliente novo (ou uma conta que está travada) pediu um serviço e você está
 
 ## De onde vem
 
-Padrão observado em diagnósticos de agências de porte pequeno e médio, antes de contratos recorrentes.
+Padrão recorrente em diagnósticos de agências de porte pequeno e médio, antes de contratos recorrentes.

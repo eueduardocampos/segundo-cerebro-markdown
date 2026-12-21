@@ -46,4 +46,4 @@ Você vai ensinar a IA a trabalhar como a sua agência trabalha, escolher ferram
 
 ## De onde vem
 
-Padrão observado em mentorias e demonstrações de uso de IA em agências de marketing de porte pequeno.
+Padrão recorrente em agências de marketing de porte pequeno que adotaram assistentes de IA.

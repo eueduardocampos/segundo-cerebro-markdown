@@ -26,7 +26,7 @@ Você percebeu que o dono (ou uma só pessoa) é o único que sabe fazer certas 
 8. **Quando a regra ou a ferramenta mudar, edite o documento e avise quem precisa rever.**
 9. **Teste o processo:** uma pessoa nova (ou uma IA que só tem o documento) consegue executar só lendo? Se não, ajuste.
 10. **Para as tarefas repetitivas, desenhe a automação em cinco partes:** gatilho, dados de entrada, ação, destino e quem recebe o aviso. Padronize a entrada em um formulário simples, trate os dados no meio do caminho, filtre antes de mandar para a IA, peça ao assistente um resumo ou classificação com formato e limite de tamanho e termine sempre com um humano conferindo.
-11. **Calcule o ganho:** tempo por tarefa vezes frequência vezes número de clientes. Cinco minutos por mês em dez clientes já somam mais de uma jornada de trabalho por ano.
+11. **Calcule o ganho:** tempo por tarefa vezes frequência vezes número de clientes. Cinco minutos por mês em dez clientes já somam cerca de um dia de trabalho por ano.
 12. **Teste a automação numa conta de teste**, registre o fluxo no processo documentado e revise o ganho depois de algumas semanas.
 
 ## Checklist final
@@ -47,4 +47,4 @@ Você percebeu que o dono (ou uma só pessoa) é o único que sabe fazer certas 
 
 ## De onde vem
 
-Padrão observado em demonstrações de documentação de processos e de automação por integração em agências pequenas.
+Padrão recorrente em agências pequenas que documentam processos e automatizam tarefas repetitivas.

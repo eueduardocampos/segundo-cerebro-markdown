@@ -42,4 +42,4 @@ Um cliente acabou de fechar (ou de passar por um diagnóstico pago) e a execuç�
 
 ## De onde vem
 
-Padrão montado a partir de várias práticas de agências pequenas, como auditoria, ficha de cliente, dossiê e modelos de rotina.
+Padrão recorrente na entrada de clientes novos em agências de porte pequeno.

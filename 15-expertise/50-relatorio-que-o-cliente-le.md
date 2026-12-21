@@ -18,7 +18,7 @@ Você vai montar ou reformular o relatório periódico de uma conta, ou precisa 
 
 1. **Use um modelo-padrão em todos os clientes**, com ajustes pontuais. Isso dá escala e permite comparar contas.
 2. **Inclua sempre um período de comparação** (o período anterior ou o mesmo período do ano anterior). Sem referência, o cliente pergunta se o número é bom ou ruim. A exceção é a primeira vez que algo roda.
-3. **Separe montagem de análise.** Peça o relatório por um formulário simples, deixe a geração automática e entregue ao analista algo pronto para interpretar. Quem atende não deveria precisar lembrar de acesso a ferramenta.
+3. **Separe montagem de análise.** Peça o relatório por um formulário simples (cliente, período e canais), deixe a geração automática e entregue ao analista algo pronto para interpretar. Quem atende não deveria precisar lembrar de acesso a ferramenta.
 4. **Escreva a interpretação em quatro blocos curtos:** o que aconteceu, por que importa, o que fazer e como decidir ou convencer o time do cliente.
 5. **Traduza os achados técnicos para o canal do cliente.** Um texto curto, em passos, que ele consiga copiar e encaminhar para quem executa.
 6. **Mantenha uma linha do tempo do projeto com os marcos:** conquistas pequenas e grandes, decisões e reuniões. O relatório é uma foto do mês, a linha do tempo conta a história de meses.
@@ -42,4 +42,4 @@ Você vai montar ou reformular o relatório periódico de uma conta, ou precisa 
 
 ## De onde vem
 
-Padrão observado na rotina de relatórios de agências de marketing de porte pequeno.
+Padrão recorrente na rotina de relatórios de agências de marketing de porte pequeno.

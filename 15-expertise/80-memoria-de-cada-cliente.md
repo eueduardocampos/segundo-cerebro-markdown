@@ -42,4 +42,4 @@ Você quer que a IA (e o time) conheça cada conta sem depender da cabeça do do
 
 ## De onde vem
 
-Padrão observado em agências que passaram a registrar cada conta em arquivos de texto lidos por IA e a automatizar o pós-reunião.
+Padrão recorrente em agências que passaram a registrar cada conta em arquivos de texto lidos por IA.

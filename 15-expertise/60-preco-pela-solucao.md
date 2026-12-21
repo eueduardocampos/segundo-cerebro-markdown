@@ -17,7 +17,7 @@ Você vai definir ou defender o preço de um serviço, sobretudo quando a IA red
 ## Passo a passo
 
 1. **Descreva o que o cliente compra como solução ou resultado**, nunca como ferramenta, hora ou "serviço feito com IA". Em vez de "30 peças geradas por IA", diga "linha de peças de campanha para todas as unidades".
-2. **Calcule seu custo (horas e ferramentas) só para conhecer o seu piso.** O custo não é o preço.
+2. **Calcule seu custo (horas e ferramentas) só para conhecer o seu piso.** Ele serve de referência mínima, não de preço.
 3. **Estime o valor do resultado para o cliente:** tempo e dinheiro que ele economiza, quantas vezes a peça é replicada, quanto custa decidir errado.
 4. **Dê preço ao diagnóstico e ao planejamento estratégico**, como itens próprios ([[15-expertise/10-diagnostico-antes-da-proposta]]).
 5. **Posicione o preço entre o seu piso e o valor percebido**, apoiado no retorno e não na tabela do concorrente.
@@ -42,4 +42,4 @@ Você vai definir ou defender o preço de um serviço, sobretudo quando a IA red
 
 ## De onde vem
 
-Padrão observado em mentorias com agências e consultores sobre como cobrar quando a produção ficou mais rápida.
+Padrão recorrente em agências e consultorias que passaram a usar IA para produzir mais rápido.

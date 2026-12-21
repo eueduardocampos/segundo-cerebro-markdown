@@ -42,4 +42,4 @@ Você vai desenhar ou revisar como as entregas são conferidas e aprovadas, por 
 
 ## De onde vem
 
-Padrão observado em processos documentados de agências de porte pequeno.
+Padrão recorrente em processos de aprovação de agências de porte pequeno.
