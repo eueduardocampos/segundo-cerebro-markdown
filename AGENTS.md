@@ -1,0 +1,37 @@
+# Segundo cérebro: instruções para a IA
+
+Esta pasta é o segundo cérebro de **[nome do projeto]**. Tudo o que você precisa saber para trabalhar aqui está em texto Markdown nesta pasta. Estas instruções valem para qualquer IA (LLM ou agente).
+
+## Ao começar uma sessão
+
+1. Leia [[00-cerebro-indice]]. Ele mostra o que existe em cada pasta.
+2. Leia só o índice da pasta em que vamos trabalhar. Não abra a pasta inteira.
+3. Antes de escrever texto em meu nome, leia [[20-contexto/30-tom-de-voz]].
+
+## Antes de mexer em arquivo, leia a skill
+
+Cada ação tem um passo a passo em `10-skills/`. Leia a skill correspondente antes de agir:
+
+| Vou... | Leio |
+|---|---|
+| Instalar ou personalizar este cérebro | [[10-skills/10-instalar-e-personalizar]] |
+| Guardar qualquer coisa | [[10-skills/15-nao-guardar-dado-sensivel]] |
+| Criar um arquivo | [[10-skills/20-criar-arquivo]] |
+| Atualizar um arquivo | [[10-skills/30-atualizar-arquivo]] |
+| Versionar, fazer commit | [[10-skills/40-versionar]] |
+| Dar nome a pasta ou arquivo | [[10-skills/50-nomenclatura]] |
+| Decidir a ordem das pastas | [[10-skills/60-ordem-das-pastas]] |
+| Criar uma pasta nova | [[10-skills/70-criar-pasta-nova]] |
+| Lidar com imagem, vídeo, PDF, planilha, código | [[10-skills/80-arquivos-que-nao-sao-md]] |
+| Aposentar um arquivo | [[10-skills/90-arquivar-obsoleto]] |
+
+## Regras que valem sempre
+
+- **Só Markdown (`.md`) aqui dentro.** Outros formatos vivem fora e ficam registrados em [[60-recursos/10-registro-de-arquivos-externos]].
+- **Nada sensível.** Se aparecer senha, chave, documento pessoal ou dado de terceiros, não salve e avise.
+- **Nada solto na raiz.** Todo arquivo novo vai para a pasta numerada que corresponde ao conteúdo.
+- **Numeração de 10 em 10.** Para encaixar algo no meio, use o número do meio (`45` entre `40` e `50`). Nunca renumere o que já existe.
+- Criou ou mudou um arquivo: atualize o índice da pasta e o campo `atualizado` do arquivo.
+- Pergunte antes de apagar, mover ou renomear em quantidade.
+- Não faça commit nem envie nada para fora sem eu pedir.
+- `90-arquivo/` só se lê quando eu pedir.
