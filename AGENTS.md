@@ -35,3 +35,10 @@ Cada ação tem um passo a passo em `10-skills/`. Leia a skill correspondente an
 - Pergunte antes de apagar, mover ou renomear em quantidade.
 - Não faça commit nem envie nada para fora sem eu pedir.
 - `90-arquivo/` só se lê quando eu pedir.
+
+## Esta versão: para-saas
+
+Feita para empresas de software como serviço (SaaS).
+
+- Neste cérebro, um projeto é uma funcionalidade, um épico ou uma iniciativa de produto.
+- Antes de gravar qualquer coisa, aplique [[10-skills/75-escrever-changelog]] e [[10-skills/15-nao-guardar-dado-sensivel]].
