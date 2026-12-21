@@ -16,3 +16,4 @@ Ferramentas, sistemas e o **registro dos arquivos que vivem fora do cérebro**.
 |---|---|
 | [[60-recursos/10-registro-de-arquivos-externos]] | Onde estão imagens, vídeos, PDFs e demais arquivos |
 | [[60-recursos/20-ferramentas-e-sistemas]] | Programas e automações que você usa |
+| [[60-recursos/30-versao-do-modelo]] | De onde veio este cérebro e quando foi conferido |
