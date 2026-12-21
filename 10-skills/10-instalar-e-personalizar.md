@@ -10,7 +10,7 @@ status: skill
 
 ## Quando usar
 
-A pessoa pediu algo como: "Instale na minha máquina, na pasta de trabalho selecionada, a estrutura inicial do cérebro contida em [link deste repositório]".
+A pessoa pediu algo como: "Instale na minha máquina, na pasta de trabalho selecionada, a estrutura inicial do cérebro, seguindo as instruções de [link da branch `como-instalar`]". Se você chegou aqui por esse link, a escolha da versão (branch) já foi feita. Se não, leia a branch `como-instalar` do repositório e pergunte qual versão combina com a pessoa.
 
 ## Passo a passo
 
