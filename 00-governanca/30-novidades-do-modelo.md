@@ -14,6 +14,12 @@ Diário do que mudou **neste modelo**: estrutura nova, skills novas, correções
 
 Cada entrada diz: o que mudou, quem é afetado e o que fazer.
 
+## 2026-12-21: pasta de expertise
+
+- **O que mudou:** nova pasta `15-expertise/` na versão `para-especialistas`, com dez skills de método (extrair e nomear o método, mapa de trabalho, diagnóstico do gargalo, oferta e esteira, conteúdo de autoridade, mentoria em grupo, produtos pequenos, diagnóstico pago, ensinar quem depende de você e IA).
+- **Quem é afetado:** quem usa esta versão para consultoria, mentoria ou ensino.
+- **O que fazer:** leia [[15-expertise/00-expertise-indice]] e adapte os passos à sua realidade.
+
 ## 2026-12-21: primeira versão pública
 
 - Estrutura numerada de 10 em 10, com pastas de skills, contexto, marca, projetos, conhecimento, produção, recursos e arquivo.
