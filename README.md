@@ -4,6 +4,8 @@
 
 Uma pasta pronta, só de texto, que serve para qualquer projeto, trabalho ou área da vida e funciona com **qualquer IA que leia arquivos** (Claude, ChatGPT, Gemini, Cursor, agentes locais). A IA lê as regras da pasta antes de agir, então ela cria, atualiza e organiza arquivos do mesmo jeito toda vez, sem você precisar explicar de novo.
 
+> **Versão `para-editoras`**: esta é a mesma estrutura da `main`, ajustada para editoras e selos de livros. A versão genérica está na branch `main`.
+
 ## Instalar com a IA (jeito mais fácil)
 
 Abra a sua IA com acesso a arquivos (por exemplo, Claude Code, Codex ou Gemini CLI) na pasta onde você quer o seu cérebro e peça:
