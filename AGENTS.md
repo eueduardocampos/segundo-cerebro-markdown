@@ -35,3 +35,10 @@ Cada ação tem um passo a passo em `10-skills/`. Leia a skill correspondente an
 - Pergunte antes de apagar, mover ou renomear em quantidade.
 - Não faça commit nem envie nada para fora sem eu pedir.
 - `90-arquivo/` só se lê quando eu pedir.
+
+## Esta versão: para-professores
+
+Feita para professoras e professores.
+
+- Neste cérebro, um projeto é uma unidade, uma sequência de aulas ou um material novo.
+- Antes de gravar qualquer coisa, aplique [[10-skills/75-criar-plano-de-aula]] e [[10-skills/15-nao-guardar-dado-sensivel]].
