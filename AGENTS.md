@@ -35,3 +35,10 @@ Cada ação tem um passo a passo em `10-skills/`. Leia a skill correspondente an
 - Pergunte antes de apagar, mover ou renomear em quantidade.
 - Não faça commit nem envie nada para fora sem eu pedir.
 - `90-arquivo/` só se lê quando eu pedir.
+
+## Esta versão: para-escolas
+
+Feita para escolas de educação básica.
+
+- Neste cérebro, um projeto é um projeto pedagógico, um evento ou uma rotina da escola.
+- Antes de gravar qualquer coisa, aplique [[10-skills/75-nunca-registrar-dados-de-alunos]] e [[10-skills/15-nao-guardar-dado-sensivel]].
