@@ -35,3 +35,10 @@ Cada ação tem um passo a passo em `10-skills/`. Leia a skill correspondente an
 - Pergunte antes de apagar, mover ou renomear em quantidade.
 - Não faça commit nem envie nada para fora sem eu pedir.
 - `90-arquivo/` só se lê quando eu pedir.
+
+## Esta versão: para-especialistas
+
+Feita para consultores e profissionais liberais que vendem conhecimento.
+
+- Neste cérebro, um projeto é um atendimento, uma consultoria ou um material. A pasta leva o **código do cliente**, nunca o nome real.
+- Antes de gravar qualquer coisa, aplique [[10-skills/75-transformar-experiencia-em-metodo]] e [[10-skills/15-nao-guardar-dado-sensivel]].
