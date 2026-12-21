@@ -14,4 +14,6 @@ O que você produz e entrega (textos, aulas, relatórios, peças) e o **passo a 
 
 | Tipo | Método |
 |---|---|
-| (nenhum ainda) | |
+| [[50-producao/10-planos-de-curso/00-planos-de-curso-indice|Planos de curso]] | [[50-producao/10-planos-de-curso/10-metodo]] |
+| [[50-producao/20-pesquisa-e-extensao/00-pesquisa-e-extensao-indice|Pesquisa e extensão]] | [[50-producao/20-pesquisa-e-extensao/10-metodo]] |
+| [[50-producao/30-processos-institucionais/00-processos-institucionais-indice|Processos institucionais]] | [[50-producao/30-processos-institucionais/10-metodo]] |
