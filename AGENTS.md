@@ -35,3 +35,10 @@ Cada ação tem um passo a passo em `10-skills/`. Leia a skill correspondente an
 - Pergunte antes de apagar, mover ou renomear em quantidade.
 - Não faça commit nem envie nada para fora sem eu pedir.
 - `90-arquivo/` só se lê quando eu pedir.
+
+## Esta versão: para-faculdades
+
+Feita para instituições de ensino superior.
+
+- Neste cérebro, um projeto é um curso, uma disciplina nova, um processo institucional ou um projeto de pesquisa ou extensão.
+- Antes de gravar qualquer coisa, aplique [[10-skills/75-documentar-processo-institucional]] e [[10-skills/15-nao-guardar-dado-sensivel]].
