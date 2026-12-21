@@ -27,7 +27,9 @@ A pessoa pediu algo como: "Instale na minha máquina, na pasta de trabalho selec
 6. **Preencha** [[20-contexto/10-sobre-o-projeto]], [[20-contexto/20-publico]], [[20-contexto/30-tom-de-voz]] e [[20-contexto/40-preferencias]] e, se houver marca, [[25-marca/10-regras-de-ouro]], [[25-marca/20-tokens]] e [[25-marca/30-componentes-da-marca]], e troque `[nome do projeto]` em `AGENTS.md` e [[00-cerebro-indice]].
 7. **Rode a verificação**: nenhum arquivo que não seja `.md` dentro da pasta (exceto os permitidos em [[00-governanca/20-estrutura-da-raiz]]), nenhum link quebrado, nenhum dado sensível.
 8. **Explique como abrir no Obsidian**: *Abrir pasta como cofre* e escolher a pasta.
-9. **Resuma** o que foi criado e o que ficou em branco. Não faça commit nem inicie repositório sem a pessoa pedir.
+9. **Registre a origem** em [[60-recursos/30-versao-do-modelo]]: repositório, branch instalada e data de hoje.
+10. **Sugira a rotina quinzenal.** Pergunte: "Quer que eu agende uma conferência a cada 15 dias para ver se este modelo tem novidades, melhorias ou aprendizados que valham para você? Ela só lê e mostra; nada muda sem a sua aprovação." Se a pessoa aceitar, crie a tarefa agendada na ferramenta que existir (tarefa agendada ou rotina da própria IA, agendador do sistema ou, no mínimo, um lembrete no calendário) com este pedido: "Siga a skill `10-skills/95-conferir-atualizacoes-do-modelo.md` deste cérebro e me mostre o que há de novo." **Não crie sem a resposta da pessoa.** Anote em [[60-recursos/30-versao-do-modelo]] se ficou ativa, recusada ou como lembrete.
+11. **Resuma** o que foi criado e o que ficou em branco. Não faça commit nem inicie repositório sem a pessoa pedir.
 
 ## Checklist final
 
@@ -35,6 +37,7 @@ A pessoa pediu algo como: "Instale na minha máquina, na pasta de trabalho selec
 - [ ] O caminho da pasta base de arquivos está registrado.
 - [ ] Os quatro arquivos de contexto estão preenchidos com palavras da pessoa.
 - [ ] Os links do índice funcionam.
+- [ ] A origem está registrada e a rotina quinzenal foi oferecida.
 
 ## Erros comuns
 
