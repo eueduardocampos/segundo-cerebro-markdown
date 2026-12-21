@@ -24,6 +24,7 @@ Cada ação tem um passo a passo em `10-skills/`. Leia a skill correspondente an
 | Criar qualquer peça para uma marca | [[10-skills/65-criar-com-componentes-da-marca]] |
 | Criar uma pasta nova | [[10-skills/70-criar-pasta-nova]] |
 | Lidar com imagem, vídeo, PDF, planilha, código | [[10-skills/80-arquivos-que-nao-sao-md]] |
+| Trabalhar com a expertise desta versão (agências) | [[15-expertise/00-expertise-indice]] |
 | Aposentar um arquivo | [[10-skills/90-arquivar-obsoleto]] |
 | Conferir se o modelo tem novidades (a cada quinzena) | [[10-skills/95-conferir-atualizacoes-do-modelo]] |
 
