@@ -21,6 +21,7 @@ Cada ação tem um passo a passo em `10-skills/`. Leia a skill correspondente an
 | Versionar, fazer commit | [[10-skills/40-versionar]] |
 | Dar nome a pasta ou arquivo | [[10-skills/50-nomenclatura]] |
 | Decidir a ordem das pastas | [[10-skills/60-ordem-das-pastas]] |
+| Criar qualquer peça para uma marca | [[10-skills/65-criar-com-componentes-da-marca]] |
 | Criar uma pasta nova | [[10-skills/70-criar-pasta-nova]] |
 | Lidar com imagem, vídeo, PDF, planilha, código | [[10-skills/80-arquivos-que-nao-sao-md]] |
 | Aposentar um arquivo | [[10-skills/90-arquivar-obsoleto]] |
@@ -28,6 +29,7 @@ Cada ação tem um passo a passo em `10-skills/`. Leia a skill correspondente an
 ## Regras que valem sempre
 
 - **Só Markdown (`.md`) aqui dentro.** Outros formatos vivem fora e ficam registrados em [[60-recursos/10-registro-de-arquivos-externos]].
+- **Peça de marca: componentes primeiro.** Monte com a página ou pasta de componentes. O que criar fora dela, salve nela e registre em [[25-marca/30-componentes-da-marca]].
 - **Nada sensível.** Se aparecer senha, chave, documento pessoal ou dado de terceiros, não salve e avise.
 - **Nada solto na raiz.** Todo arquivo novo vai para a pasta numerada que corresponde ao conteúdo.
 - **Numeração de 10 em 10.** Para encaixar algo no meio, use o número do meio (`45` entre `40` e `50`). Nunca renumere o que já existe.
