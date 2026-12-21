@@ -14,4 +14,6 @@ O que você produz e entrega (textos, aulas, relatórios, peças) e o **passo a 
 
 | Tipo | Método |
 |---|---|
-| (nenhum ainda) | |
+| [[50-producao/10-planos-de-aula/00-planos-de-aula-indice|Planos de aula]] | [[50-producao/10-planos-de-aula/10-metodo]] |
+| [[50-producao/20-materiais-didaticos/00-materiais-didaticos-indice|Materiais didáticos]] | [[50-producao/20-materiais-didaticos/10-metodo]] |
+| [[50-producao/30-avaliacoes/00-avaliacoes-indice|Avaliações]] | [[50-producao/30-avaliacoes/10-metodo]] |
