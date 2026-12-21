@@ -14,4 +14,5 @@ O que você produz e entrega (textos, aulas, relatórios, peças) e o **passo a 
 
 | Tipo | Método |
 |---|---|
-| (nenhum ainda) | |
+| [[50-producao/10-atendimento/00-atendimento-indice|Atendimento]] | [[50-producao/10-atendimento/10-metodo]] |
+| [[50-producao/20-conteudo-de-autoridade/00-conteudo-de-autoridade-indice|Conteúdo de autoridade]] | [[50-producao/20-conteudo-de-autoridade/10-metodo]] |
