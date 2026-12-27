@@ -10,7 +10,7 @@ status: indice
 
 ← [[00-cerebro-indice]]
 
-Quem é você (ou o projeto), para quem fala e como fala. A IA lê isto antes de produzir qualquer texto em seu nome. Preenchido na entrevista de [[10-skills/10-instalar-e-personalizar]].
+Quem é você (ou o projeto), para quem fala e como fala. A IA lê isto antes de produzir qualquer texto em seu nome. Preenchido na entrevista de [[10-skills/05-guiar-o-comeco]].
 
 | Arquivo | O que tem |
 |---|---|
@@ -19,3 +19,4 @@ Quem é você (ou o projeto), para quem fala e como fala. A IA lê isto antes de
 | [[20-contexto/30-tom-de-voz]] | Como você escreve e fala |
 | [[20-contexto/40-preferencias]] | Regras pessoais que a IA sempre respeita |
 | [[20-contexto/50-posicionamento-pessoal]] | Posicionamento pessoal |
+| [[20-contexto/60-decisoes]] | O que já foi decidido, e por quê |

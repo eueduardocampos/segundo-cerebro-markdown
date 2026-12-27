@@ -15,4 +15,4 @@ As regras da própria pasta. A IA lê isto quando precisa entender **por que** a
 | [[00-governanca/10-principios]] | Os princípios do cérebro |
 | [[00-governanca/20-estrutura-da-raiz]] | O que pode ficar na raiz |
 | [[00-governanca/30-novidades-do-modelo]] | O que mudou neste modelo, para quem já instalou |
-| [[00-governanca/modelos/00-modelos-indice|modelos]] | Modelos de arquivo para copiar |
+| [[00-governanca/modelos/00-modelos-indice\|modelos]] | Modelos de arquivo para copiar |
