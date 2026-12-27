@@ -18,6 +18,7 @@ Registro de **de onde veio** este cérebro e quando foi conferido. A IA preenche
 | Branch instalada | [preencher na instalação] |
 | Data da instalação | [AAAA-MM-DD] |
 | Última checagem de novidades | [AAAA-MM-DD] |
+| Começo guiado | não iniciado |
 | Rotina quinzenal | [ativa, recusada ou lembrete manual] |
 
 ## Histórico de checagens
