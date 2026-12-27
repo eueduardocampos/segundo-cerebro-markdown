@@ -14,9 +14,11 @@ Os números pulam de cinco em cinco ou de dez em dez de propósito: dá para enc
 
 | Skill | Quando |
 |---|---|
+| [[10-skills/05-guiar-o-comeco]] | Cérebro em branco, ou "me ajude a começar" |
 | [[10-skills/10-instalar-e-personalizar]] | Alguém pediu para instalar ou personalizar o cérebro |
 | [[10-skills/15-nao-guardar-dado-sensivel]] | Antes de guardar qualquer informação |
 | [[10-skills/20-criar-arquivo]] | Criar uma nota, peça ou registro |
+| [[10-skills/25-guardar-e-encontrar]] | "Guarde isso" e "o que eu tenho sobre...?" |
 | [[10-skills/30-atualizar-arquivo]] | Mudar um arquivo existente |
 | [[10-skills/40-versionar]] | Registrar a mudança no histórico |
 | [[10-skills/50-nomenclatura]] | Dar nome a pasta ou arquivo |
@@ -25,8 +27,11 @@ Os números pulam de cinco em cinco ou de dez em dez de propósito: dá para enc
 | [[10-skills/70-criar-pasta-nova]] | Acrescentar uma pasta |
 | [[10-skills/75-documentar-cliente-sem-expor]] | Registre aprendizados e decisões de uma conta sem guardar o que identifica o cliente. |
 | [[15-expertise/00-expertise-indice]] | Métodos de agência em passo a passo: diagnóstico, escopo, aprovação, relatório, preço, onboarding e IA |
+| [[10-skills/76-ver-no-obsidian]] | Ver e navegar o cérebro |
 | [[10-skills/80-arquivos-que-nao-sao-md]] | Aparecer imagem, vídeo, PDF, planilha ou código |
+| [[10-skills/85-revisao-da-semana]] | "Vamos fazer a revisão da semana" |
 | [[10-skills/90-arquivar-obsoleto]] | Aposentar algo que perdeu a validade |
 | [[10-skills/95-conferir-atualizacoes-do-modelo]] | A cada quinzena, ver se o modelo tem novidades |
+| [[10-skills/97-usar-so-pela-conversa]] | A IA não grava no computador |
 
 Regra desta pasta: **só Markdown**. Se uma skill precisar de um script ou de um arquivo de outro formato, ele vive fora e o caminho fica em [[60-recursos/10-registro-de-arquivos-externos]].
