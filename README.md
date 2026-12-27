@@ -15,7 +15,7 @@ Depois de instalado, você não precisa ler nada. A IA conduz o começo (uma fot
 
 Isso é automático com uma IA que grava arquivos. Só pela conversa, ela devolve o arquivo atualizado e você troca no projeto.
 
-Método de [Eduardo Campos](https://github.com/eueduardocampos).
+Método de [Eduardo Campos](https://github.com/eueduardocampos). Para entender o porquê de cada pasta, leia a [metodologia completa, em PDF](metodologia-segundo-cerebro.pdf), com um exemplo do começo ao fim.
 
 ## Instalar com a IA (jeito mais fácil)
 

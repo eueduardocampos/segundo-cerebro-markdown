@@ -18,6 +18,7 @@ Na raiz só pode haver:
 | `AGENTS.md` | Porta de entrada da IA (instruções para qualquer LLM) |
 | `CLAUDE.md` | Só um ponteiro para o `AGENTS.md`, para ferramentas que procuram esse nome |
 | `LICENSE` | Licença, se a pasta for publicada |
+| `metodologia-segundo-cerebro.pdf` | A metodologia do modelo, para a pessoa ler. É a única exceção ao "só Markdown" |
 | `00-cerebro-indice.md` | O mapa geral |
 | Pastas numeradas (`00-`, `10-`, `20-`...) | Todo o resto |
 | Arquivos de configuração (`.gitignore`, `.obsidian/`) | Ferramentas |
