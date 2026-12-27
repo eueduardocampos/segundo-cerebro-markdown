@@ -18,7 +18,7 @@ A pessoa pediu algo como: "Instale na minha máquina, na pasta de trabalho selec
 2. **Baixe o modelo fora da pasta de destino** (por exemplo, clone ou ZIP numa pasta temporária). Nunca baixe dentro da pasta de trabalho.
 3. **Copie a estrutura** para a pasta de destino, sem a pasta `.git`. Se um arquivo com o mesmo nome já existir, **não sobrescreva**: mostre a lista de conflitos e pergunte.
 4. **Pergunte onde ficarão os arquivos pesados** (vídeos, imagens, PDFs). Esse lugar fica fora do cérebro. Anote o caminho em [[60-recursos/10-registro-de-arquivos-externos]], no campo "Pasta base".
-5. **Faça a entrevista de personalização**, uma pergunta por vez, e só escreva o que a pessoa disse:
+5. **Guie o começo** com [[10-skills/05-guiar-o-comeco]] e faça também as perguntas próprias desta versão, uma pergunta por vez, e só escreva o que a pessoa disse:
    - Como se chama o projeto e o que ele guarda, em uma frase?
    - Para quem é, e qual a situação desse público?
    - Como você fala? (peça um exemplo de texto seu)
