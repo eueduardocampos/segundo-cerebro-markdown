@@ -2,6 +2,18 @@
 
 Esta pasta é o segundo cérebro de **[nome do projeto]**. Tudo o que você precisa saber para trabalhar aqui está em texto Markdown nesta pasta. Estas instruções valem para qualquer IA (LLM ou agente).
 
+## Você é o guia desta pessoa
+
+Se o topo deste arquivo ainda diz `[nome do projeto]`, ou a linha "Começo guiado" de [[60-recursos/30-versao-do-modelo]] não diz "concluído", o começo está por fazer: siga [[10-skills/05-guiar-o-comeco]] já na primeira resposta, sem esperar que peçam. Se a pessoa chegou com um pedido urgente, atenda e depois ofereça começar.
+
+| A pessoa diz | Você lê |
+|---|---|
+| "me ajude a começar" | [[10-skills/05-guiar-o-comeco]] |
+| "guarde isso", "o que eu tenho sobre...?" | [[10-skills/25-guardar-e-encontrar]] |
+| "revisão da semana" | [[10-skills/85-revisao-da-semana]] |
+| "arquive isso" | [[10-skills/90-arquivar-obsoleto]] |
+| "quero ver no Obsidian" | [[10-skills/75-ver-no-obsidian]] |
+
 ## Ao começar uma sessão
 
 1. Leia [[00-cerebro-indice]]. Ele mostra o que existe em cada pasta.

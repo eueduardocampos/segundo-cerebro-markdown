@@ -4,6 +4,19 @@
 
 Uma pasta pronta, só de texto, que serve para qualquer projeto, trabalho ou área da vida e funciona com **qualquer IA que leia arquivos** (Claude, ChatGPT, Gemini, Cursor, agentes locais). A IA lê as regras da pasta antes de agir, então ela cria, atualiza e organiza arquivos do mesmo jeito toda vez, sem você precisar explicar de novo.
 
+## A sua IA vira o guia
+
+Depois de instalado, você não precisa ler nada. A IA conduz o começo (uma foto de como ela responde hoje, seis perguntas, o cérebro preenchido e um teste numa conversa nova) e cuida da manutenção quando você pede:
+
+- "Guarde isso no meu cérebro."
+- "O que eu tenho sobre tal assunto?"
+- "Vamos fazer a revisão da semana."
+- "Arquive isso."
+
+Isso é automático com uma IA que grava arquivos. Só pela conversa, ela devolve o arquivo atualizado e você troca no projeto.
+
+Método de [Eduardo Campos](https://github.com/eueduardocampos).
+
 ## Instalar com a IA (jeito mais fácil)
 
 Abra a sua IA com acesso a arquivos (por exemplo, Claude Code, Codex ou Gemini CLI) na pasta onde você quer o seu cérebro e peça:

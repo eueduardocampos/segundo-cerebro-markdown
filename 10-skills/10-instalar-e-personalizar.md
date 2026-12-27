@@ -18,13 +18,8 @@ A pessoa pediu algo como: "Instale na minha máquina, na pasta de trabalho selec
 2. **Baixe o modelo fora da pasta de destino** (por exemplo, clone ou ZIP numa pasta temporária). Nunca baixe dentro da pasta de trabalho.
 3. **Copie a estrutura** para a pasta de destino, sem a pasta `.git`. Se um arquivo com o mesmo nome já existir, **não sobrescreva**: mostre a lista de conflitos e pergunte.
 4. **Pergunte onde ficarão os arquivos pesados** (vídeos, imagens, PDFs). Esse lugar fica fora do cérebro. Anote o caminho em [[60-recursos/10-registro-de-arquivos-externos]], no campo "Pasta base".
-5. **Faça a entrevista de personalização**, uma pergunta por vez, e só escreva o que a pessoa disse:
-   - Como se chama o projeto e o que ele guarda, em uma frase?
-   - Para quem é, e qual a situação desse público?
-   - Como você fala? (peça um exemplo de texto seu)
-   - Que preferências devo respeitar sempre?
-   - Você tem um arquivo de design da marca (Figma ou outro)? Onde ficam os componentes? (registre em [[25-marca/30-componentes-da-marca]])
-6. **Preencha** [[20-contexto/10-sobre-o-projeto]], [[20-contexto/20-publico]], [[20-contexto/30-tom-de-voz]] e [[20-contexto/40-preferencias]] e, se houver marca, [[25-marca/10-regras-de-ouro]], [[25-marca/20-tokens]] e [[25-marca/30-componentes-da-marca]], e troque `[nome do projeto]` em `AGENTS.md` e [[00-cerebro-indice]].
+5. **Guie o começo** com [[10-skills/05-guiar-o-comeco]], que faz as perguntas e preenche o contexto.
+6. **Se houver marca**, pergunte onde ficam os componentes (Figma ou outro) e preencha [[25-marca/10-regras-de-ouro]], [[25-marca/20-tokens]] e [[25-marca/30-componentes-da-marca]].
 7. **Rode a verificação**: nenhum arquivo que não seja `.md` dentro da pasta (exceto os permitidos em [[00-governanca/20-estrutura-da-raiz]]), nenhum link quebrado, nenhum dado sensível.
 8. **Explique como abrir no Obsidian**: *Abrir pasta como cofre* e escolher a pasta.
 9. **Registre a origem** em [[60-recursos/30-versao-do-modelo]]: repositório, branch instalada e data de hoje.

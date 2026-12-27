@@ -27,7 +27,7 @@ Um assunto novo não cabe em nenhuma pasta existente.
 5. No índice, escreva uma frase dizendo **o que entra** e **o que não entra**.
 6. Acrescente a pasta ao índice do nível acima e ao [[00-cerebro-indice]], se for na raiz.
 7. Se a pasta nova vai guardar arquivos de outros formatos, crie o lugar deles **fora** do cérebro e registre em [[60-recursos/10-registro-de-arquivos-externos]].
-8. Registre em [[10-skills/40-versionar|commit próprio]] com o tipo `estrutura`.
+8. Se a pessoa pedir para registrar no histórico, use um [[10-skills/40-versionar|commit próprio]] com o tipo `estrutura`.
 
 ## Checklist final
 
