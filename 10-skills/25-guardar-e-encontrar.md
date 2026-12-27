@@ -23,7 +23,7 @@ A pessoa disse "guarde isso", "anota no cérebro" ou perguntou "o que eu tenho s
 | Algo em andamento | `30-projetos/` |
 | O que aprendeu e quer reaproveitar | `40-conhecimento/` |
 | Passo a passo ou receita que se repete | `50-producao/` |
-| Escolha que vale daqui para a frente | [[20-contexto/50-decisoes]] |
+| Escolha que vale daqui para a frente | [[20-contexto/60-decisoes]] |
 | Regra sobre como responder | [[20-contexto/40-preferencias]] |
 
 4. Se for um passo a passo, confirme os passos antes de escrever.

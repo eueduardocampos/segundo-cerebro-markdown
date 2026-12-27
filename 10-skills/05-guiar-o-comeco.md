@@ -45,6 +45,8 @@ Avise que são seis perguntas, uma por vez, e faça a primeira. Pule a que ela j
 5. O que te irrita nas respostas da IA, e o que ela deveria fazer sempre?
 6. O que alguém que começasse a trabalhar com você hoje precisaria saber primeiro?
 
+Se o passo 5 de [[10-skills/10-instalar-e-personalizar]] tem perguntas próprias desta versão, faça-as em seguida, uma por vez, pulando as repetidas.
+
 Se o pedido da etapa 1 depende de um dado que falta (data, preço, lugar), pergunte e anote junto do pedido, não no cérebro. Pessoas de fora entram por apelido ou papel, sem telefone, e-mail ou documento.
 
 Feche com um resumo curto e pergunte o que está errado. Corrija antes de seguir.
@@ -60,13 +62,13 @@ Diga em poucas linhas o que vai escrever e onde. Com o sim dela:
 | 3 | um arquivo por projeto, `30-projetos/AAAA-MM-DD-nome/nome.md`, pelo [[00-governanca/modelos/20-modelo-projeto]], com uma linha no índice de projetos. Aqui não precisa de índice próprio nem de três arquivos |
 | 4 | [[20-contexto/30-tom-de-voz]]: descreva o que dá para ver no texto e guarde o texto como exemplo |
 | 5 | [[20-contexto/40-preferencias]] |
-| 6 | onde couber; uma escolha que vale daqui para a frente vai para [[20-contexto/50-decisoes]], com o motivo |
+| 6 | onde couber; uma escolha que vale daqui para a frente vai para [[20-contexto/60-decisoes]], com o motivo |
 
 Siga [[10-skills/20-criar-arquivo]] e atualize os índices. Depois limpe os arquivos preenchidos: apague as instruções que já vinham no modelo (as linhas com `>`; o texto dela fica), as seções e campos que ela não respondeu, os `...`, os `[marcadores]` e as linhas "(exemplo)"; troque `status: rascunho` por `status: ativo`. Confira se nenhum link quebrou. No fim, conte em cinco linhas o que foi criado.
 
 ## Etapa 4 de 6: ver no Obsidian (opcional)
 
-Ofereça com [[10-skills/75-ver-no-obsidian]]. Se ela não quiser, siga.
+Ofereça com [[10-skills/76-ver-no-obsidian]]. Se ela não quiser, siga.
 
 ## Etapa 5 de 6: o teste
 

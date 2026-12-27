@@ -12,7 +12,7 @@ Se o topo deste arquivo ainda diz `[nome do projeto]`, ou a linha "Começo guiad
 | "guarde isso", "o que eu tenho sobre...?" | [[10-skills/25-guardar-e-encontrar]] |
 | "revisão da semana" | [[10-skills/85-revisao-da-semana]] |
 | "arquive isso" | [[10-skills/90-arquivar-obsoleto]] |
-| "quero ver no Obsidian" | [[10-skills/75-ver-no-obsidian]] |
+| "quero ver no Obsidian" | [[10-skills/76-ver-no-obsidian]] |
 
 ## Ao começar uma sessão
 

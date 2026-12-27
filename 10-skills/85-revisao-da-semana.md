@@ -16,7 +16,7 @@ A pessoa pediu "vamos fazer a revisão da semana".
 
 1. O que andou e o que parou em cada projeto? Atualize os arquivos.
 2. O que você aprendeu que vale guardar?
-3. Que decisão tomou? Anote com o motivo em [[20-contexto/50-decisoes]].
+3. Que decisão tomou? Anote com o motivo em [[20-contexto/60-decisoes]].
 4. Algum projeto acabou? Com o sim dela, siga [[10-skills/90-arquivar-obsoleto]]. Explique que arquivar guarda, não apaga.
 5. A IA errou a mesma coisa mais de uma vez? Registre em [[20-contexto/40-preferencias]].
 
